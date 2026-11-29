@@ -1,5 +1,75 @@
 [
   {
+    "id": "bd81a6c565e5d048",
+    "title": "Турнирная таблица РПЛ сезона 2026/27",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/41/347876034918419.jpeg",
+    "teaser": "Турнирная таблица РПЛ сезона 2026/27",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0c393ddb880f23647cc046",
+    "publishedAt": "2026-11-29T19:04:41.000Z",
+    "createdAt": "2026-11-29T23:51:44.797Z",
+    "updatedAt": "2026-11-29T23:51:44.797Z"
+  },
+  {
+    "id": "7e64336eec870d42",
+    "title": "«Локомотив» выиграл второй матч подряд и ушел из зоны стыковых матчей РПЛ",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/3/22/417959757759223.png",
+    "teaser": "«Локомотив» выиграл второй матч подряд и ушел из зоны стыковых матчей РПЛ",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0c6a2ed31da4b02bb5ff11",
+    "publishedAt": "2026-11-29T18:55:34.000Z",
+    "createdAt": "2026-11-29T23:51:41.482Z",
+    "updatedAt": "2026-11-29T23:51:41.483Z"
+  },
+  {
+    "id": "8a88686e57a1741a",
+    "title": "«Арсенал» вырвал ничью у «Манчестер Сити», дважды уступая в счете",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/26/777959774672268.jpeg",
+    "teaser": "«Арсенал» вырвал ничью у «Манчестер Сити», дважды уступая в счете",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0c70ddb0d2a06efc3f35be",
+    "publishedAt": "2026-11-29T18:49:22.000Z",
+    "createdAt": "2026-11-29T23:51:42.543Z",
+    "updatedAt": "2026-11-29T23:51:42.543Z"
+  },
+  {
+    "id": "88dc16a3b6be5820",
+    "title": "Синдаров впервые повел в матче за мировую шахматную корону",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/13/147959767302130.png",
+    "teaser": "Синдаров впервые повел в матче за мировую шахматную корону",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0c6d6f62f8785bc631d4d8",
+    "publishedAt": "2026-11-29T18:32:56.000Z",
+    "createdAt": "2026-11-29T23:51:43.637Z",
+    "updatedAt": "2026-11-29T23:51:43.637Z"
+  },
+  {
+    "id": "7b9b0ef5c2ca4f59",
+    "title": "Антонелли выиграл гонку F1 в Катаре, Ферстаппен завершит сезон вторым",
+    "sport": "Другое",
+    "category": "Формула-1",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/41/147959722904410.jpeg",
+    "teaser": "Антонелли выиграл гонку F1 в Катаре, Ферстаппен завершит сезон вторым",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0c59f0c2deb79d4cb8f1ef",
+    "publishedAt": "2026-11-29T17:46:37.000Z",
+    "createdAt": "2026-11-29T23:51:45.876Z",
+    "updatedAt": "2026-11-29T23:51:45.876Z"
+  },
+  {
     "id": "6621af1a7f6e4169",
     "title": "«Динамо» не смогло обойти «Зенит» в РПЛ, сыграв вничью в меньшинстве",
     "sport": "Футбол",
@@ -10,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c54a4f70604be13f31dcc",
     "publishedAt": "2026-11-29T16:45:04.000Z",
-    "createdAt": "2026-11-29T17:32:40.228Z",
-    "updatedAt": "2026-11-29T17:32:40.228Z"
+    "createdAt": "2026-11-29T23:51:49.047Z",
+    "updatedAt": "2026-11-29T23:51:49.047Z"
   },
   {
     "id": "fe5af7cccf058a4a",
@@ -24,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c4dce1d18f20f0d0d01e4",
     "publishedAt": "2026-11-29T16:32:36.000Z",
-    "createdAt": "2026-11-29T17:32:41.329Z",
-    "updatedAt": "2026-11-29T17:32:41.329Z"
+    "createdAt": "2026-11-29T23:51:50.218Z",
+    "updatedAt": "2026-11-29T23:51:50.218Z"
   },
   {
     "id": "7a9b7dd24e6e7598",
@@ -38,8 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c474802259cb276ccdc33",
     "publishedAt": "2026-11-29T15:58:10.000Z",
-    "createdAt": "2026-11-29T17:32:42.483Z",
-    "updatedAt": "2026-11-29T17:32:42.483Z"
+    "createdAt": "2026-11-29T23:51:51.278Z",
+    "updatedAt": "2026-11-29T23:51:51.278Z"
   },
   {
     "id": "b6290e3ea1ff0cf9",
@@ -52,78 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c3f6af3203656bac28f62",
     "publishedAt": "2026-11-29T15:27:40.000Z",
-    "createdAt": "2026-11-29T17:32:43.675Z",
-    "updatedAt": "2026-11-29T17:32:43.675Z"
-  },
-  {
-    "id": "4fda1c8f0112474d",
-    "title": "Пенальти спасло «Краснодар» от проигрыша «Ростову»",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/15/697959618995158.png",
-    "teaser": "Пенальти спасло «Краснодар» от проигрыша «Ростову»",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c30f13b744503e60cbe49",
-    "publishedAt": "2026-11-29T14:18:51.000Z",
-    "createdAt": "2026-11-29T17:32:46.801Z",
-    "updatedAt": "2026-11-29T17:32:46.801Z"
-  },
-  {
-    "id": "d64f9e1eac5878ef",
-    "title": "СКА впервые после разгрома «Спартака» победил на своем льду в КХЛ",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/77/197959595437770.png",
-    "teaser": "СКА впервые после разгрома «Спартака» победил на своем льду в КХЛ",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c29470155b8c7f1472fff",
-    "publishedAt": "2026-11-29T13:47:46.000Z",
-    "createdAt": "2026-11-29T17:32:48.010Z",
-    "updatedAt": "2026-11-29T17:32:48.010Z"
-  },
-  {
-    "id": "fc138ccf471b9cc0",
-    "title": "Россиянка финишировала четвертой на Кубке мира, но потом получила штраф",
-    "sport": "Другое",
-    "category": "Другие",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/68/777959562084682.png",
-    "teaser": "Россиянка финишировала четвертой на Кубке мира, но потом получила штраф",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c147f74a1e03013be6f75",
-    "publishedAt": "2026-11-29T12:58:21.000Z",
-    "createdAt": "2026-11-29T17:32:49.164Z",
-    "updatedAt": "2026-11-29T17:32:49.164Z"
-  },
-  {
-    "id": "13562600936ccaa0",
-    "title": "Клуб РПЛ из зоны вылета уволил тренера после четырех поражений подряд",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/56/697959550341567.png",
-    "teaser": "Клуб РПЛ из зоны вылета уволил тренера после четырех поражений подряд",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c18264e514fd9d9a34e3e",
-    "publishedAt": "2026-11-29T12:37:26.000Z",
-    "createdAt": "2026-11-29T17:32:51.225Z",
-    "updatedAt": "2026-11-29T17:32:51.225Z"
-  },
-  {
-    "id": "0a568eadeb5733eb",
-    "title": "Аутсайдер РПЛ вырвал победу после пенальти за «безрассудное нарушение»",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/90/557959544196904.png",
-    "teaser": "Аутсайдер РПЛ вырвал победу после пенальти за «безрассудное нарушение»",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c0e12f3203656bac28f36",
-    "publishedAt": "2026-11-29T12:15:31.000Z",
-    "createdAt": "2026-11-29T17:32:50.090Z",
-    "updatedAt": "2026-11-29T17:32:50.090Z"
+    "createdAt": "2026-11-29T23:51:52.387Z",
+    "updatedAt": "2026-11-29T23:51:52.387Z"
   },
   {
     "id": "815c75d1dc8b40dd",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0017255e2ed76366e4dde4",
     "publishedAt": "2026-11-29T07:21:45.000Z",
-    "createdAt": "2026-11-29T17:32:45.717Z",
-    "updatedAt": "2026-11-29T17:32:45.717Z"
+    "createdAt": "2026-11-29T23:51:47.907Z",
+    "updatedAt": "2026-11-29T23:51:47.907Z"
   }
 ]
