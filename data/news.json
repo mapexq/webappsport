@@ -1,5 +1,61 @@
 [
   {
+    "id": "0ce87f73d52798af",
+    "title": "Сборная Италии после победы на Кубке Дэвиса установила рекорд XXI века",
+    "sport": "Теннис",
+    "category": "Теннис",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/63/707960214832635.jpeg",
+    "teaser": "Сборная Италии после победы на Кубке Дэвиса установила рекорд XXI века",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0d1c987a1cbbd1e2553d73",
+    "publishedAt": "2026-11-30T07:13:46.000Z",
+    "createdAt": "2026-11-30T07:24:43.824Z",
+    "updatedAt": "2026-11-30T07:24:43.824Z"
+  },
+  {
+    "id": "8952d4dfafdc98c5",
+    "title": "Сына Роналду впервые вызвали в основную команду «Ан-Наср»",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/62/787960203256624.jpeg",
+    "teaser": "Сына Роналду впервые вызвали в основную команду «Ан-Наср»",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0d149d6dec7e10aee1512e",
+    "publishedAt": "2026-11-30T06:44:00.000Z",
+    "createdAt": "2026-11-30T07:24:44.833Z",
+    "updatedAt": "2026-11-30T07:24:44.833Z"
+  },
+  {
+    "id": "65df27ea5f3c0f4f",
+    "title": "Как российские лыжники впервые с 2022 года выступили на этапе Кубка мира",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/71/427958758311716.jpeg",
+    "teaser": "Как российские лыжники впервые с 2022 года выступили на этапе Кубка мира",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0acd83b92f4bb38fbb6b7a",
+    "publishedAt": "2026-11-30T05:01:42.000Z",
+    "createdAt": "2026-11-30T07:24:45.827Z",
+    "updatedAt": "2026-11-30T07:24:45.827Z"
+  },
+  {
+    "id": "f73108e5dace83b0",
+    "title": "Как в России оценили лишение Канады турниров из-за невыдачи виз атлетам",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/27/557959481916271.jpeg",
+    "teaser": "Как в России оценили лишение Канады турниров из-за невыдачи виз атлетам",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b0bfab7ab2b24739c720856",
+    "publishedAt": "2026-11-29T21:00:04.000Z",
+    "createdAt": "2026-11-30T07:24:46.783Z",
+    "updatedAt": "2026-11-30T07:24:46.783Z"
+  },
+  {
     "id": "bd81a6c565e5d048",
     "title": "Турнирная таблица РПЛ сезона 2026/27",
     "sport": "Футбол",
@@ -10,8 +66,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c393ddb880f23647cc046",
     "publishedAt": "2026-11-29T19:04:41.000Z",
-    "createdAt": "2026-11-29T23:51:44.797Z",
-    "updatedAt": "2026-11-29T23:51:44.797Z"
+    "createdAt": "2026-11-30T07:24:50.931Z",
+    "updatedAt": "2026-11-30T07:24:50.931Z"
   },
   {
     "id": "7e64336eec870d42",
@@ -24,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c6a2ed31da4b02bb5ff11",
     "publishedAt": "2026-11-29T18:55:34.000Z",
-    "createdAt": "2026-11-29T23:51:41.482Z",
-    "updatedAt": "2026-11-29T23:51:41.483Z"
+    "createdAt": "2026-11-30T07:24:47.845Z",
+    "updatedAt": "2026-11-30T07:24:47.845Z"
   },
   {
     "id": "8a88686e57a1741a",
@@ -38,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c70ddb0d2a06efc3f35be",
     "publishedAt": "2026-11-29T18:49:22.000Z",
-    "createdAt": "2026-11-29T23:51:42.543Z",
-    "updatedAt": "2026-11-29T23:51:42.543Z"
+    "createdAt": "2026-11-30T07:24:48.968Z",
+    "updatedAt": "2026-11-30T07:24:48.968Z"
   },
   {
     "id": "88dc16a3b6be5820",
@@ -52,8 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c6d6f62f8785bc631d4d8",
     "publishedAt": "2026-11-29T18:32:56.000Z",
-    "createdAt": "2026-11-29T23:51:43.637Z",
-    "updatedAt": "2026-11-29T23:51:43.637Z"
+    "createdAt": "2026-11-30T07:24:50.022Z",
+    "updatedAt": "2026-11-30T07:24:50.022Z"
   },
   {
     "id": "7b9b0ef5c2ca4f59",
@@ -66,64 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0c59f0c2deb79d4cb8f1ef",
     "publishedAt": "2026-11-29T17:46:37.000Z",
-    "createdAt": "2026-11-29T23:51:45.876Z",
-    "updatedAt": "2026-11-29T23:51:45.876Z"
-  },
-  {
-    "id": "6621af1a7f6e4169",
-    "title": "«Динамо» не смогло обойти «Зенит» в РПЛ, сыграв вничью в меньшинстве",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/63/737959702323631.png",
-    "teaser": "«Динамо» не смогло обойти «Зенит» в РПЛ, сыграв вничью в меньшинстве",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c54a4f70604be13f31dcc",
-    "publishedAt": "2026-11-29T16:45:04.000Z",
-    "createdAt": "2026-11-29T23:51:49.047Z",
-    "updatedAt": "2026-11-29T23:51:49.047Z"
-  },
-  {
-    "id": "fe5af7cccf058a4a",
-    "title": "Медведев заменил Синнера на турнире в Эр-Рияде с рекордными призовыми",
-    "sport": "Теннис",
-    "category": "Теннис",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/82/337959685028826.jpeg",
-    "teaser": "Медведев заменил Синнера на турнире в Эр-Рияде с рекордными призовыми",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c4dce1d18f20f0d0d01e4",
-    "publishedAt": "2026-11-29T16:32:36.000Z",
-    "createdAt": "2026-11-29T23:51:50.218Z",
-    "updatedAt": "2026-11-29T23:51:50.218Z"
-  },
-  {
-    "id": "7a9b7dd24e6e7598",
-    "title": "Вратарь сборной России на последнем победном МЧМ завершил карьеру",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/42/097959674892427.png",
-    "teaser": "Вратарь сборной России на последнем победном МЧМ завершил карьеру",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c474802259cb276ccdc33",
-    "publishedAt": "2026-11-29T15:58:10.000Z",
-    "createdAt": "2026-11-29T23:51:51.278Z",
-    "updatedAt": "2026-11-29T23:51:51.278Z"
-  },
-  {
-    "id": "b6290e3ea1ff0cf9",
-    "title": "Мануэль Нойер заявил о планах завершить карьеру в 2027 году",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/85/307959648374852.jpeg",
-    "teaser": "Мануэль Нойер заявил о планах завершить карьеру в 2027 году",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0c3f6af3203656bac28f62",
-    "publishedAt": "2026-11-29T15:27:40.000Z",
-    "createdAt": "2026-11-29T23:51:52.387Z",
-    "updatedAt": "2026-11-29T23:51:52.387Z"
+    "createdAt": "2026-11-30T07:24:51.951Z",
+    "updatedAt": "2026-11-30T07:24:51.951Z"
   },
   {
     "id": "815c75d1dc8b40dd",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0017255e2ed76366e4dde4",
     "publishedAt": "2026-11-29T07:21:45.000Z",
-    "createdAt": "2026-11-29T23:51:47.907Z",
-    "updatedAt": "2026-11-29T23:51:47.907Z"
+    "createdAt": "2026-11-30T07:24:53.716Z",
+    "updatedAt": "2026-11-30T07:24:53.716Z"
   }
 ]
