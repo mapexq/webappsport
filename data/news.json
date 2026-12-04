@@ -1,5 +1,19 @@
 [
   {
+    "id": "2f27468620368c6c",
+    "title": "Второй раз в истории НХЛ голкиперы забросили две шайбы за один сезон",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/15/047963688360152.jpeg",
+    "teaser": "Второй раз в истории НХЛ голкиперы забросили две шайбы за один сезон",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b126993eef991bb2b7e89c9",
+    "publishedAt": "2026-12-04T07:43:07.000Z",
+    "createdAt": "2026-12-04T16:45:15.378Z",
+    "updatedAt": "2026-12-04T16:45:15.378Z"
+  },
+  {
     "id": "22391bdfcfd930b6",
     "title": "Овечкин обновил два антирекорда в НХЛ",
     "sport": "Хоккей",
@@ -10,8 +24,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b126702778b710c89053890",
     "publishedAt": "2026-12-04T07:22:33.000Z",
-    "createdAt": "2026-12-04T07:39:32.949Z",
-    "updatedAt": "2026-12-04T07:39:32.949Z"
+    "createdAt": "2026-12-04T16:45:16.409Z",
+    "updatedAt": "2026-12-04T16:45:16.409Z"
   },
   {
     "id": "b924f75dc304904d",
@@ -24,8 +38,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b0dbb02e757878474d8cf79",
     "publishedAt": "2026-12-04T05:00:36.000Z",
-    "createdAt": "2026-12-04T07:39:33.957Z",
-    "updatedAt": "2026-12-04T07:39:33.957Z"
+    "createdAt": "2026-12-04T16:45:17.455Z",
+    "updatedAt": "2026-12-04T16:45:17.455Z"
   },
   {
     "id": "65a1e3de8ee8b636",
@@ -38,8 +52,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b11c3f6aa1e9e62ab8a4e5a",
     "publishedAt": "2026-12-03T20:18:23.000Z",
-    "createdAt": "2026-12-04T07:39:34.990Z",
-    "updatedAt": "2026-12-04T07:39:34.990Z"
+    "createdAt": "2026-12-04T16:45:18.530Z",
+    "updatedAt": "2026-12-04T16:45:18.530Z"
   },
   {
     "id": "ae3950214e01211f",
@@ -52,8 +66,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b11bc3c2519ba11d5739d53",
     "publishedAt": "2026-12-03T19:19:44.000Z",
-    "createdAt": "2026-12-04T07:39:36.039Z",
-    "updatedAt": "2026-12-04T07:39:36.039Z"
+    "createdAt": "2026-12-04T16:45:19.518Z",
+    "updatedAt": "2026-12-04T16:45:19.518Z"
   },
   {
     "id": "b36dbac1bccbc23a",
@@ -66,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b11b8c117bdb1acae0e2bd0",
     "publishedAt": "2026-12-03T18:56:55.000Z",
-    "createdAt": "2026-12-04T07:39:37.997Z",
-    "updatedAt": "2026-12-04T07:39:37.997Z"
+    "createdAt": "2026-12-04T16:45:21.585Z",
+    "updatedAt": "2026-12-04T16:45:21.585Z"
   },
   {
     "id": "0a4f16bad806d3fc",
@@ -80,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b11a34f778b710c89053820",
     "publishedAt": "2026-12-03T17:42:48.000Z",
-    "createdAt": "2026-12-04T07:39:37.075Z",
-    "updatedAt": "2026-12-04T07:39:37.075Z"
+    "createdAt": "2026-12-04T16:45:20.510Z",
+    "updatedAt": "2026-12-04T16:45:20.510Z"
   },
   {
     "id": "892578f1ab1a5b04",
@@ -94,8 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b119faab2deedef8519f526",
     "publishedAt": "2026-12-03T17:12:55.000Z",
-    "createdAt": "2026-12-04T07:39:40.172Z",
-    "updatedAt": "2026-12-04T07:39:40.172Z"
+    "createdAt": "2026-12-04T16:45:23.639Z",
+    "updatedAt": "2026-12-04T16:45:23.639Z"
   },
   {
     "id": "395090089094a784",
@@ -108,22 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b119ac12519ba11d5739d3f",
     "publishedAt": "2026-12-03T16:59:29.000Z",
-    "createdAt": "2026-12-04T07:39:39.124Z",
-    "updatedAt": "2026-12-04T07:39:39.124Z"
-  },
-  {
-    "id": "10371df44fec6f06",
-    "title": "СКА вел 2:0, но проиграл бывшему клубу Разина",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/34/347841191298346.svg",
-    "teaser": "СКА вел 2:0, но проиграл бывшему клубу Разина",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b1196a271c671191eac9143",
-    "publishedAt": "2026-12-03T16:28:53.000Z",
-    "createdAt": "2026-12-04T07:39:42.963Z",
-    "updatedAt": "2026-12-04T07:39:42.963Z"
+    "createdAt": "2026-12-04T16:45:22.637Z",
+    "updatedAt": "2026-12-04T16:45:22.637Z"
   },
   {
     "id": "2b5fc09a1c166788",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b1189a42519ba11d5739d1a",
     "publishedAt": "2026-12-03T15:50:10.000Z",
-    "createdAt": "2026-12-04T07:39:41.213Z",
-    "updatedAt": "2026-12-04T07:39:41.213Z"
+    "createdAt": "2026-12-04T16:45:24.705Z",
+    "updatedAt": "2026-12-04T16:45:24.705Z"
   }
 ]
