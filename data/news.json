@@ -1,5 +1,89 @@
 [
   {
+    "id": "2e6022d974959936",
+    "title": "Бывший биатлонист сборной России Баландин погиб в зоне военной операции",
+    "sport": "Другое",
+    "category": "Биатлон",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/66/907977025176666.jpeg",
+    "teaser": "Бывший биатлонист сборной России Баландин погиб в зоне военной операции",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b26c20687b57108cfa1300a",
+    "publishedAt": "2026-12-19T18:04:25.000Z",
+    "createdAt": "2026-12-19T18:13:01.042Z",
+    "updatedAt": "2026-12-19T18:13:01.042Z"
+  },
+  {
+    "id": "85622d1bffea5e48",
+    "title": "Чемпионат России по фигурному катанию: расписание, результаты, трансляции",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/96/017975253360964.png",
+    "teaser": "Чемпионат России по фигурному катанию: расписание, результаты, трансляции",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b240938980eb88fa4d81fb3",
+    "publishedAt": "2026-12-19T18:03:20.000Z",
+    "createdAt": "2026-12-19T18:13:03.150Z",
+    "updatedAt": "2026-12-19T18:13:03.150Z"
+  },
+  {
+    "id": "0ae2f21b3c63353d",
+    "title": "Трусова выиграла чемпионат России по фигурному катанию",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/48/797977019821488.jpeg",
+    "teaser": "Трусова выиграла чемпионат России по фигурному катанию",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b26b6274cae6db7932d5a01",
+    "publishedAt": "2026-12-19T17:46:41.000Z",
+    "createdAt": "2026-12-19T18:12:59.934Z",
+    "updatedAt": "2026-12-19T18:12:59.934Z"
+  },
+  {
+    "id": "d51a0574374e19e9",
+    "title": "Побеждавший четыре раза в АПЛ лидер сборной Украины нашел новый клуб",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/45/477976955681457.jpeg",
+    "teaser": "Побеждавший четыре раза в АПЛ лидер сборной Украины нашел новый клуб",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b26a81cba2fd9af653af576",
+    "publishedAt": "2026-12-19T16:05:37.000Z",
+    "createdAt": "2026-12-19T18:13:05.307Z",
+    "updatedAt": "2026-12-19T18:13:05.307Z"
+  },
+  {
+    "id": "680d3be45432caec",
+    "title": "Фигурист Галлямов взял на себя вину за падение Мишиной на ЧР",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/62/607976945624627.jpeg",
+    "teaser": "Фигурист Галлямов взял на себя вину за падение Мишиной на ЧР",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b26a4474cae6db7932d59f0",
+    "publishedAt": "2026-12-19T15:46:05.000Z",
+    "createdAt": "2026-12-19T18:13:02.099Z",
+    "updatedAt": "2026-12-19T18:13:02.099Z"
+  },
+  {
+    "id": "13ed8543862df114",
+    "title": "Фигуристы Бойкова и Козловский выиграли чемпионат России в парном катании",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/39/517976898366391.jpeg",
+    "teaser": "Фигуристы Бойкова и Козловский выиграли чемпионат России в парном катании",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b26850476188ac6a8037112",
+    "publishedAt": "2026-12-19T14:20:40.000Z",
+    "createdAt": "2026-12-19T18:13:06.546Z",
+    "updatedAt": "2026-12-19T18:13:06.546Z"
+  },
+  {
     "id": "135e32ac590065e6",
     "title": "World Tennis назвала 16-летнюю россиянку одним из главных открытий сезона",
     "sport": "Теннис",
@@ -10,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b267fe847c38782d716def9",
     "publishedAt": "2026-12-19T13:15:30.000Z",
-    "createdAt": "2026-12-19T13:57:20.647Z",
-    "updatedAt": "2026-12-19T13:57:20.647Z"
+    "createdAt": "2026-12-19T18:13:07.673Z",
+    "updatedAt": "2026-12-19T18:13:07.673Z"
   },
   {
     "id": "b8821b381f732857",
@@ -24,22 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b26776417caa1cf0c110d2c",
     "publishedAt": "2026-12-19T12:36:16.000Z",
-    "createdAt": "2026-12-19T13:57:21.797Z",
-    "updatedAt": "2026-12-19T13:57:21.797Z"
-  },
-  {
-    "id": "8118ad69e524764d",
-    "title": "Чемпионат России по фигурному катанию: расписание, результаты, трансляции",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/96/017975253360964.png",
-    "teaser": "Чемпионат России по фигурному катанию: расписание, результаты, трансляции",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b240938980eb88fa4d81fb3",
-    "publishedAt": "2026-12-19T11:51:34.000Z",
-    "createdAt": "2026-12-19T13:57:23.982Z",
-    "updatedAt": "2026-12-19T13:57:23.982Z"
+    "createdAt": "2026-12-19T18:13:08.724Z",
+    "updatedAt": "2026-12-19T18:13:08.724Z"
   },
   {
     "id": "4161679cb3f3de01",
@@ -52,78 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2662647c1d8ab101a93fe4",
     "publishedAt": "2026-12-19T11:39:27.000Z",
-    "createdAt": "2026-12-19T13:57:22.905Z",
-    "updatedAt": "2026-12-19T13:57:22.905Z"
-  },
-  {
-    "id": "2c0c9f877c0973c5",
-    "title": "Судан попросил у ФИФА прямую путевку на ЧМ-2030 из-за гражданской войны",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/58/607976793068589.jpeg",
-    "teaser": "Судан попросил у ФИФА прямую путевку на ЧМ-2030 из-за гражданской войны",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b26685f7c03cc34749478b2",
-    "publishedAt": "2026-12-19T11:32:07.000Z",
-    "createdAt": "2026-12-19T13:57:26.252Z",
-    "updatedAt": "2026-12-19T13:57:26.252Z"
-  },
-  {
-    "id": "dcaea5ccc5fe2ce4",
-    "title": "Лыжник Мальцев в отсутствие Большунова выиграл «разделку» на Кубке России",
-    "sport": "Другое",
-    "category": "Другие",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/35/587976771811359.jpeg",
-    "teaser": "Лыжник Мальцев в отсутствие Большунова выиграл «разделку» на Кубке России",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b26605b957b682a89837d2a",
-    "publishedAt": "2026-12-19T10:52:19.000Z",
-    "createdAt": "2026-12-19T13:57:27.502Z",
-    "updatedAt": "2026-12-19T13:57:27.502Z"
-  },
-  {
-    "id": "c6f6a623d3d17d7e",
-    "title": "Легенда UFC Орловский проиграл бой за чемпионский титул Misfits Boxing",
-    "sport": "Единоборства",
-    "category": "Единоборства",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/53/647976759491530.jpeg",
-    "teaser": "Легенда UFC Орловский проиграл бой за чемпионский титул Misfits Boxing",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b265b84469a0811dad3d127",
-    "publishedAt": "2026-12-19T10:35:25.000Z",
-    "createdAt": "2026-12-19T13:57:28.658Z",
-    "updatedAt": "2026-12-19T13:57:28.658Z"
-  },
-  {
-    "id": "1cb4489a71621b1e",
-    "title": "Свищев заявил, что не хочет отпускать лыжницу Степанову в биатлон",
-    "sport": "Другое",
-    "category": "Биатлон",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/64/827976732132647.jpeg",
-    "teaser": "Свищев заявил, что не хочет отпускать лыжницу Степанову в биатлон",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2650c3b9fec614b7f264ba",
-    "publishedAt": "2026-12-19T09:54:11.000Z",
-    "createdAt": "2026-12-19T13:57:30.016Z",
-    "updatedAt": "2026-12-19T13:57:30.016Z"
-  },
-  {
-    "id": "cd4f52e21b8e1488",
-    "title": "Биатлонисты Резцова и Евменов выиграли пасьюты на этапе Кубка России",
-    "sport": "Другое",
-    "category": "Биатлон",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/92/647976705686927.jpeg",
-    "teaser": "Биатлонисты Резцова и Евменов выиграли пасьюты на этапе Кубка России",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b26466a13f8a1f995857dbd",
-    "publishedAt": "2026-12-19T09:13:31.000Z",
-    "createdAt": "2026-12-19T13:57:31.209Z",
-    "updatedAt": "2026-12-19T13:57:31.209Z"
+    "createdAt": "2026-12-19T18:13:09.778Z",
+    "updatedAt": "2026-12-19T18:13:09.778Z"
   },
   {
     "id": "51f417a82a5c85ef",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b254dca41c4c2b2a7b16c09",
     "publishedAt": "2026-12-18T21:00:28.000Z",
-    "createdAt": "2026-12-19T13:57:25.109Z",
-    "updatedAt": "2026-12-19T13:57:25.109Z"
+    "createdAt": "2026-12-19T18:13:04.262Z",
+    "updatedAt": "2026-12-19T18:13:04.262Z"
   }
 ]
