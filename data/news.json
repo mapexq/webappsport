@@ -1,5 +1,47 @@
 [
   {
+    "id": "b08547454900bf34",
+    "title": "«Ванкувер» c Томасом Мюллером впервые в истории стал чемпионом MLS",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/62/387976648676620.jpeg",
+    "teaser": "«Ванкувер» c Томасом Мюллером впервые в истории стал чемпионом MLS",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2630280a4257927a1eb017",
+    "publishedAt": "2026-12-19T07:28:17.000Z",
+    "createdAt": "2026-12-19T07:38:05.871Z",
+    "updatedAt": "2026-12-19T07:38:05.871Z"
+  },
+  {
+    "id": "7d387caf4d6c7ba0",
+    "title": "Российский форвард оформил ассистентский хет-трик в матче НХЛ",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/84/037976638824847.jpeg",
+    "teaser": "Российский форвард оформил ассистентский хет-трик в матче НХЛ",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b262c1e76188ac6a80370f7",
+    "publishedAt": "2026-12-19T07:10:32.000Z",
+    "createdAt": "2026-12-19T07:38:06.673Z",
+    "updatedAt": "2026-12-19T07:38:06.673Z"
+  },
+  {
+    "id": "51f417a82a5c85ef",
+    "title": "Грозят ли IIHF санкции за неисполнение решения CAS о допуске России",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/14/137976074356145.jpeg",
+    "teaser": "Грозят ли IIHF санкции за неисполнение решения CAS о допуске России",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b254dca41c4c2b2a7b16c09",
+    "publishedAt": "2026-12-18T21:00:28.000Z",
+    "createdAt": "2026-12-19T07:38:07.579Z",
+    "updatedAt": "2026-12-19T07:38:07.579Z"
+  },
+  {
     "id": "41f5c1d9c5045751",
     "title": "УЕФА обязал «Марсель» провести оставшиеся матчи Лиги Европы без зрителей",
     "sport": "Футбол",
@@ -10,8 +52,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b257dc204586a3771617986",
     "publishedAt": "2026-12-18T18:50:29.000Z",
-    "createdAt": "2026-12-19T01:05:12.383Z",
-    "updatedAt": "2026-12-19T01:05:12.383Z"
+    "createdAt": "2026-12-19T07:38:10.679Z",
+    "updatedAt": "2026-12-19T07:38:10.679Z"
   },
   {
     "id": "0fe97f7ef281bd91",
@@ -24,8 +66,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2577903f74a38ada237109",
     "publishedAt": "2026-12-18T18:21:05.000Z",
-    "createdAt": "2026-12-19T01:05:10.390Z",
-    "updatedAt": "2026-12-19T01:05:10.390Z"
+    "createdAt": "2026-12-19T07:38:08.602Z",
+    "updatedAt": "2026-12-19T07:38:08.602Z"
   },
   {
     "id": "88db199ec9aab085",
@@ -38,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b240938980eb88fa4d81fb3",
     "publishedAt": "2026-12-18T18:11:19.000Z",
-    "createdAt": "2026-12-19T01:05:13.520Z",
-    "updatedAt": "2026-12-19T01:05:13.520Z"
+    "createdAt": "2026-12-19T07:38:11.583Z",
+    "updatedAt": "2026-12-19T07:38:11.583Z"
   },
   {
     "id": "641fc0f79d34e8f0",
@@ -52,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b25609a5b7df340b2e3058a",
     "publishedAt": "2026-12-18T17:50:30.000Z",
-    "createdAt": "2026-12-19T01:05:11.390Z",
-    "updatedAt": "2026-12-19T01:05:11.390Z"
+    "createdAt": "2026-12-19T07:38:09.627Z",
+    "updatedAt": "2026-12-19T07:38:09.627Z"
   },
   {
     "id": "cbd1a1d80f34b7aa",
@@ -66,8 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b255c6c842389bb0b45d757",
     "publishedAt": "2026-12-18T16:44:02.000Z",
-    "createdAt": "2026-12-19T01:05:14.711Z",
-    "updatedAt": "2026-12-19T01:05:14.711Z"
+    "createdAt": "2026-12-19T07:38:12.609Z",
+    "updatedAt": "2026-12-19T07:38:12.609Z"
   },
   {
     "id": "9d618f5a8f4807bd",
@@ -80,22 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b255a9a2d4f5b8fed12ffb6",
     "publishedAt": "2026-12-18T16:23:23.000Z",
-    "createdAt": "2026-12-19T01:05:15.749Z",
-    "updatedAt": "2026-12-19T01:05:15.749Z"
-  },
-  {
-    "id": "8cfe2305fb8fa07f",
-    "title": "Работающая с Миррой Андреевой Кончита Мартинес признана WTA тренером года",
-    "sport": "Теннис",
-    "category": "Теннис",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/46/787976074589469.jpeg",
-    "teaser": "Работающая с Миррой Андреевой Кончита Мартинес признана WTA тренером года",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b254feb95fa39819a1c6685",
-    "publishedAt": "2026-12-18T15:35:00.000Z",
-    "createdAt": "2026-12-19T01:05:19.732Z",
-    "updatedAt": "2026-12-19T01:05:19.732Z"
+    "createdAt": "2026-12-19T07:38:13.623Z",
+    "updatedAt": "2026-12-19T07:38:13.623Z"
   },
   {
     "id": "ccf65f55af45b275",
@@ -108,35 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2548fb116067fb29cc132e",
     "publishedAt": "2026-12-18T15:13:12.000Z",
-    "createdAt": "2026-12-19T01:05:16.593Z",
-    "updatedAt": "2026-12-19T01:05:16.593Z"
-  },
-  {
-    "id": "b2d28a68ad336234",
-    "title": "Конкурент Сафонова впервые в сезоне сыграет матч за ПСЖ",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/3/15/857976059610153.jpeg",
-    "teaser": "Конкурент Сафонова впервые в сезоне сыграет матч за ПСЖ",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2546fd334086f652f45330",
-    "publishedAt": "2026-12-18T15:04:38.000Z",
-    "createdAt": "2026-12-19T01:05:18.685Z",
-    "updatedAt": "2026-12-19T01:05:18.685Z"
-  },
-  {
-    "id": "5cfce9f3a64bfa86",
-    "title": "Трусова с отставанием 0,46 балла стала второй в короткой программе на ЧР",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/95/967976044162950.jpeg",
-    "teaser": "Трусова с отставанием 0,46 балла стала второй в короткой программе на ЧР",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b253fc1ca0ad3a343e25f4a",
-    "publishedAt": "2026-12-18T14:39:08.000Z",
-    "createdAt": "2026-12-19T01:05:17.647Z",
-    "updatedAt": "2026-12-19T01:05:17.647Z"
+    "createdAt": "2026-12-19T07:38:14.649Z",
+    "updatedAt": "2026-12-19T07:38:14.649Z"
   }
 ]
