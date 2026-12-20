@@ -1,5 +1,75 @@
 [
   {
+    "id": "1aa28c9f4c34a837",
+    "title": "Фигурист после победы на чемпионате России извинился за критику судейства",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/81/247977646736810.png",
+    "teaser": "Фигурист после победы на чемпионате России извинился за критику судейства",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b27b5f90ec377a10d2f0543",
+    "publishedAt": "2026-12-20T11:26:57.000Z",
+    "createdAt": "2026-12-20T11:57:40.736Z",
+    "updatedAt": "2026-12-20T11:57:40.736Z"
+  },
+  {
+    "id": "7deb7b24ae2e33fe",
+    "title": "Клуб НБА оштрафовали на $15 млн за читерство с потолком зарплат",
+    "sport": "Баскетбол",
+    "category": "Баскетбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/81/607977631514815.jpeg",
+    "teaser": "Клуб НБА оштрафовали на $15 млн за читерство с потолком зарплат",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b27af7735f6ba3894642a9b",
+    "publishedAt": "2026-12-20T11:00:41.000Z",
+    "createdAt": "2026-12-20T11:57:41.624Z",
+    "updatedAt": "2026-12-20T11:57:41.624Z"
+  },
+  {
+    "id": "63a19ecf86663a8a",
+    "title": "Капризов установил рекорд клуба НХЛ в первом матче после травмы",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/61/967977610917617.jpeg",
+    "teaser": "Капризов установил рекорд клуба НХЛ в первом матче после травмы",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b279a7913f699fcb2d7d8ca",
+    "publishedAt": "2026-12-20T10:21:50.000Z",
+    "createdAt": "2026-12-20T11:57:43.688Z",
+    "updatedAt": "2026-12-20T11:57:43.688Z"
+  },
+  {
+    "id": "141f585e616ca8f8",
+    "title": "Чемпион НХЛ и участник Олимпиады в Сочи Антти Ниеми умер в 43 года",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/98/967977596599987.png",
+    "teaser": "Чемпион НХЛ и участник Олимпиады в Сочи Антти Ниеми умер в 43 года",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b27a19eef0e34ccc24600f6",
+    "publishedAt": "2026-12-20T09:59:35.000Z",
+    "createdAt": "2026-12-20T11:57:42.656Z",
+    "updatedAt": "2026-12-20T11:57:42.656Z"
+  },
+  {
+    "id": "8fbda53da1a5392f",
+    "title": "Россиянина признали лучшим игроком дня в НХЛ за ассистентский покер",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/20/247977573343204.jpeg",
+    "teaser": "Россиянина признали лучшим игроком дня в НХЛ за ассистентский покер",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b27996b6ed11a8cbb4e8900",
+    "publishedAt": "2026-12-20T09:32:54.000Z",
+    "createdAt": "2026-12-20T11:57:44.780Z",
+    "updatedAt": "2026-12-20T11:57:44.780Z"
+  },
+  {
     "id": "4a04eba3a5c846fb",
     "title": "IIHF отклонила апелляцию ФХР на проведение молодежного ЧМ-2027 без России",
     "sport": "Хоккей",
@@ -10,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b26cf84469a0811dad3d18c",
     "publishedAt": "2026-12-19T18:53:59.000Z",
-    "createdAt": "2026-12-20T05:58:48.677Z",
-    "updatedAt": "2026-12-20T05:58:48.677Z"
+    "createdAt": "2026-12-20T11:57:45.868Z",
+    "updatedAt": "2026-12-20T11:57:45.868Z"
   },
   {
     "id": "6758136bea1cebe0",
@@ -24,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b26cb5c166a7d4d418baa6e",
     "publishedAt": "2026-12-19T18:28:03.000Z",
-    "createdAt": "2026-12-20T05:58:52.804Z",
-    "updatedAt": "2026-12-20T05:58:52.804Z"
+    "createdAt": "2026-12-20T11:57:50.244Z",
+    "updatedAt": "2026-12-20T11:57:50.244Z"
   },
   {
     "id": "2e6022d974959936",
@@ -38,8 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b26c20687b57108cfa1300a",
     "publishedAt": "2026-12-19T18:04:25.000Z",
-    "createdAt": "2026-12-20T05:58:50.667Z",
-    "updatedAt": "2026-12-20T05:58:50.667Z"
+    "createdAt": "2026-12-20T11:57:47.956Z",
+    "updatedAt": "2026-12-20T11:57:47.956Z"
   },
   {
     "id": "85622d1bffea5e48",
@@ -52,8 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b240938980eb88fa4d81fb3",
     "publishedAt": "2026-12-19T18:03:20.000Z",
-    "createdAt": "2026-12-20T05:58:51.734Z",
-    "updatedAt": "2026-12-20T05:58:51.734Z"
+    "createdAt": "2026-12-20T11:57:48.997Z",
+    "updatedAt": "2026-12-20T11:57:48.997Z"
   },
   {
     "id": "0ae2f21b3c63353d",
@@ -66,77 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b26b6274cae6db7932d5a01",
     "publishedAt": "2026-12-19T17:46:41.000Z",
-    "createdAt": "2026-12-20T05:58:49.731Z",
-    "updatedAt": "2026-12-20T05:58:49.731Z"
-  },
-  {
-    "id": "d51a0574374e19e9",
-    "title": "Побеждавший четыре раза в АПЛ лидер сборной Украины нашел новый клуб",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/45/477976955681457.jpeg",
-    "teaser": "Побеждавший четыре раза в АПЛ лидер сборной Украины нашел новый клуб",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b26a81cba2fd9af653af576",
-    "publishedAt": "2026-12-19T16:05:37.000Z",
-    "createdAt": "2026-12-20T05:58:55.995Z",
-    "updatedAt": "2026-12-20T05:58:55.995Z"
-  },
-  {
-    "id": "680d3be45432caec",
-    "title": "Фигурист Галлямов взял на себя вину за падение Мишиной на ЧР",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/62/607976945624627.jpeg",
-    "teaser": "Фигурист Галлямов взял на себя вину за падение Мишиной на ЧР",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b26a4474cae6db7932d59f0",
-    "publishedAt": "2026-12-19T15:46:05.000Z",
-    "createdAt": "2026-12-20T05:58:53.862Z",
-    "updatedAt": "2026-12-20T05:58:53.862Z"
-  },
-  {
-    "id": "13ed8543862df114",
-    "title": "Фигуристы Бойкова и Козловский выиграли чемпионат России в парном катании",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/39/517976898366391.jpeg",
-    "teaser": "Фигуристы Бойкова и Козловский выиграли чемпионат России в парном катании",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b26850476188ac6a8037112",
-    "publishedAt": "2026-12-19T14:20:40.000Z",
-    "createdAt": "2026-12-20T05:58:57.163Z",
-    "updatedAt": "2026-12-20T05:58:57.163Z"
-  },
-  {
-    "id": "135e32ac590065e6",
-    "title": "World Tennis назвала 16-летнюю россиянку одним из главных открытий сезона",
-    "sport": "Теннис",
-    "category": "Теннис",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/03/907976853054032.jpeg",
-    "teaser": "World Tennis назвала 16-летнюю россиянку одним из главных открытий сезона",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b267fe847c38782d716def9",
-    "publishedAt": "2026-12-19T13:15:30.000Z",
-    "createdAt": "2026-12-20T05:58:58.161Z",
-    "updatedAt": "2026-12-20T05:58:58.161Z"
-  },
-  {
-    "id": "51f417a82a5c85ef",
-    "title": "Грозят ли IIHF санкции за неисполнение решения CAS о допуске России",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/14/137976074356145.jpeg",
-    "teaser": "Грозят ли IIHF санкции за неисполнение решения CAS о допуске России",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b254dca41c4c2b2a7b16c09",
-    "publishedAt": "2026-12-18T21:00:28.000Z",
-    "createdAt": "2026-12-20T05:58:54.942Z",
-    "updatedAt": "2026-12-20T05:58:54.942Z"
+    "createdAt": "2026-12-20T11:57:46.854Z",
+    "updatedAt": "2026-12-20T11:57:46.854Z"
   }
 ]
