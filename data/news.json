@@ -1,5 +1,33 @@
 [
   {
+    "id": "e99e9a3c5e61ff1f",
+    "title": "Китайский клуб КХЛ отправил в отставку главного тренера",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/63/687979224404634.jpeg",
+    "teaser": "Китайский клуб КХЛ отправил в отставку главного тренера",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2a1a9ed3519ac8b2cc090c",
+    "publishedAt": "2026-12-22T07:14:19.000Z",
+    "createdAt": "2026-12-22T07:27:53.647Z",
+    "updatedAt": "2026-12-22T07:27:53.647Z"
+  },
+  {
+    "id": "d712ea8aecdbe63e",
+    "title": "Овечкин обменялся джерси с первым номером драфта НХЛ 2026 года",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/43/647979209098434.jpeg",
+    "teaser": "Овечкин обменялся джерси с первым номером драфта НХЛ 2026 года",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2a150341088aca12fc0eb1",
+    "publishedAt": "2026-12-22T06:57:42.000Z",
+    "createdAt": "2026-12-22T07:27:54.661Z",
+    "updatedAt": "2026-12-22T07:27:54.661Z"
+  },
+  {
     "id": "d0b18c93aabdad8a",
     "title": "Сбежавшего из психбольницы фаната задержали у дома капитана «Баварии»",
     "sport": "Футбол",
@@ -10,8 +38,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2975279ae186e3e50d175d",
     "publishedAt": "2026-12-21T19:51:07.000Z",
-    "createdAt": "2026-12-22T00:16:10.611Z",
-    "updatedAt": "2026-12-22T00:16:10.611Z"
+    "createdAt": "2026-12-22T07:27:56.794Z",
+    "updatedAt": "2026-12-22T07:27:56.794Z"
   },
   {
     "id": "9f738d89004e413a",
@@ -24,8 +52,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b296b3ec0d030a9ba28a46d",
     "publishedAt": "2026-12-21T19:28:55.000Z",
-    "createdAt": "2026-12-22T00:16:09.645Z",
-    "updatedAt": "2026-12-22T00:16:09.645Z"
+    "createdAt": "2026-12-22T07:27:55.725Z",
+    "updatedAt": "2026-12-22T07:27:55.725Z"
   },
   {
     "id": "6929decaf3cf0d37",
@@ -38,8 +66,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b296af5c0d030a9ba28a46a",
     "publishedAt": "2026-12-21T18:26:01.000Z",
-    "createdAt": "2026-12-22T00:16:14.662Z",
-    "updatedAt": "2026-12-22T00:16:14.662Z"
+    "createdAt": "2026-12-22T07:28:01.068Z",
+    "updatedAt": "2026-12-22T07:28:01.068Z"
   },
   {
     "id": "7e59c12e68de0bb8",
@@ -52,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b29583a5a8d2832f6373db1",
     "publishedAt": "2026-12-21T17:38:07.000Z",
-    "createdAt": "2026-12-22T00:16:11.613Z",
-    "updatedAt": "2026-12-22T00:16:11.613Z"
+    "createdAt": "2026-12-22T07:27:57.879Z",
+    "updatedAt": "2026-12-22T07:27:57.879Z"
   },
   {
     "id": "bde3aee919141b69",
@@ -66,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b294eb99ae186e3e50d175b",
     "publishedAt": "2026-12-21T16:38:32.000Z",
-    "createdAt": "2026-12-22T00:16:12.607Z",
-    "updatedAt": "2026-12-22T00:16:12.607Z"
+    "createdAt": "2026-12-22T07:27:58.947Z",
+    "updatedAt": "2026-12-22T07:27:58.947Z"
   },
   {
     "id": "0113e8bdcd95f243",
@@ -80,22 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2945d687d557e70088c197",
     "publishedAt": "2026-12-21T15:53:59.000Z",
-    "createdAt": "2026-12-22T00:16:13.659Z",
-    "updatedAt": "2026-12-22T00:16:13.659Z"
-  },
-  {
-    "id": "c16bb38d47cda316",
-    "title": "UWW обсудит перенос турниров по борьбе из-за санкций ЕС к России",
-    "sport": "Единоборства",
-    "category": "Единоборства",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/18/427978648779186.png",
-    "teaser": "UWW обсудит перенос турниров по борьбе из-за санкций ЕС к России",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b293d2ccc09a5fe64b796e1",
-    "publishedAt": "2026-12-21T15:25:11.000Z",
-    "createdAt": "2026-12-22T00:16:18.682Z",
-    "updatedAt": "2026-12-22T00:16:18.682Z"
+    "createdAt": "2026-12-22T07:28:00.006Z",
+    "updatedAt": "2026-12-22T07:28:00.006Z"
   },
   {
     "id": "7e93aa14a49b602a",
@@ -108,22 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b293bec475b8c8885453f35",
     "publishedAt": "2026-12-21T14:59:51.000Z",
-    "createdAt": "2026-12-22T00:16:15.659Z",
-    "updatedAt": "2026-12-22T00:16:15.659Z"
-  },
-  {
-    "id": "6b460b27ed1ec7b7",
-    "title": "Курбан Бердыев возглавил «Локомотив»",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/45/507978576440457.jpeg",
-    "teaser": "Курбан Бердыев возглавил «Локомотив»",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b29207028178b295b8d042f",
-    "publishedAt": "2026-12-21T13:21:04.000Z",
-    "createdAt": "2026-12-22T00:16:17.679Z",
-    "updatedAt": "2026-12-22T00:16:17.679Z"
+    "createdAt": "2026-12-22T07:28:02.324Z",
+    "updatedAt": "2026-12-22T07:28:02.324Z"
   },
   {
     "id": "c14da86a461c05a3",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b29156045838260394bf254",
     "publishedAt": "2026-12-21T12:31:31.000Z",
-    "createdAt": "2026-12-22T00:16:16.664Z",
-    "updatedAt": "2026-12-22T00:16:16.664Z"
+    "createdAt": "2026-12-22T07:28:03.410Z",
+    "updatedAt": "2026-12-22T07:28:03.410Z"
   }
 ]
