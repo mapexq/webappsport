@@ -1,5 +1,61 @@
 [
   {
+    "id": "d0b18c93aabdad8a",
+    "title": "Сбежавшего из психбольницы фаната задержали у дома капитана «Баварии»",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/3/03/907978797604033.jpeg",
+    "teaser": "Сбежавшего из психбольницы фаната задержали у дома капитана «Баварии»",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2975279ae186e3e50d175d",
+    "publishedAt": "2026-12-21T19:51:07.000Z",
+    "createdAt": "2026-12-22T00:16:10.611Z",
+    "updatedAt": "2026-12-22T00:16:10.611Z"
+  },
+  {
+    "id": "9f738d89004e413a",
+    "title": "Овечкин сыграл против игрока, до рождения которого забил 122 гола в НХЛ",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/33/117978785999331.jpeg",
+    "teaser": "Овечкин сыграл против игрока, до рождения которого забил 122 гола в НХЛ",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b296b3ec0d030a9ba28a46d",
+    "publishedAt": "2026-12-21T19:28:55.000Z",
+    "createdAt": "2026-12-22T00:16:09.645Z",
+    "updatedAt": "2026-12-22T00:16:09.645Z"
+  },
+  {
+    "id": "6929decaf3cf0d37",
+    "title": "Лучший бомбардир Игр-2018 четвертым в КХЛ достиг отметки 500 передач",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/3/24/307978770800243.png",
+    "teaser": "Лучший бомбардир Игр-2018 четвертым в КХЛ достиг отметки 500 передач",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b296af5c0d030a9ba28a46a",
+    "publishedAt": "2026-12-21T18:26:01.000Z",
+    "createdAt": "2026-12-22T00:16:14.662Z",
+    "updatedAt": "2026-12-22T00:16:14.662Z"
+  },
+  {
+    "id": "7e59c12e68de0bb8",
+    "title": "Глава УЕФА объяснил, чем его шокировали политики ЕС в санкциях к России",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/3/54/627978718330543.png",
+    "teaser": "Глава УЕФА объяснил, чем его шокировали политики ЕС в санкциях к России",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b29583a5a8d2832f6373db1",
+    "publishedAt": "2026-12-21T17:38:07.000Z",
+    "createdAt": "2026-12-22T00:16:11.613Z",
+    "updatedAt": "2026-12-22T00:16:11.613Z"
+  },
+  {
     "id": "bde3aee919141b69",
     "title": "Матвей Сафонов вошел в топ-100 лучших футболистов мира по версии Guardiаn",
     "sport": "Футбол",
@@ -10,8 +66,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b294eb99ae186e3e50d175b",
     "publishedAt": "2026-12-21T16:38:32.000Z",
-    "createdAt": "2026-12-21T17:44:05.998Z",
-    "updatedAt": "2026-12-21T17:44:05.998Z"
+    "createdAt": "2026-12-22T00:16:12.607Z",
+    "updatedAt": "2026-12-22T00:16:12.607Z"
   },
   {
     "id": "0113e8bdcd95f243",
@@ -24,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2945d687d557e70088c197",
     "publishedAt": "2026-12-21T15:53:59.000Z",
-    "createdAt": "2026-12-21T17:44:06.945Z",
-    "updatedAt": "2026-12-21T17:44:06.945Z"
+    "createdAt": "2026-12-22T00:16:13.659Z",
+    "updatedAt": "2026-12-22T00:16:13.659Z"
   },
   {
     "id": "c16bb38d47cda316",
@@ -38,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b293d2ccc09a5fe64b796e1",
     "publishedAt": "2026-12-21T15:25:11.000Z",
-    "createdAt": "2026-12-21T17:44:08.845Z",
-    "updatedAt": "2026-12-21T17:44:08.845Z"
+    "createdAt": "2026-12-22T00:16:18.682Z",
+    "updatedAt": "2026-12-22T00:16:18.682Z"
   },
   {
     "id": "7e93aa14a49b602a",
@@ -52,50 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b293bec475b8c8885453f35",
     "publishedAt": "2026-12-21T14:59:51.000Z",
-    "createdAt": "2026-12-21T17:44:07.901Z",
-    "updatedAt": "2026-12-21T17:44:07.901Z"
-  },
-  {
-    "id": "8c480a384977ee90",
-    "title": "Стали известны сроки контракта Бердыева в «Локомотиве»",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/82/307978636783829.jpeg",
-    "teaser": "Стали известны сроки контракта Бердыева в «Локомотиве»",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b29355056421337d4afbc9c",
-    "publishedAt": "2026-12-21T14:43:08.000Z",
-    "createdAt": "2026-12-21T17:44:09.793Z",
-    "updatedAt": "2026-12-21T17:44:09.793Z"
-  },
-  {
-    "id": "02a9e2de62f6eb66",
-    "title": "Российский арбитр впервые за долгое время будет судить матчи FIBA",
-    "sport": "Баскетбол",
-    "category": "Баскетбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/94/837978622475945.jpeg",
-    "teaser": "Российский арбитр впервые за долгое время будет судить матчи FIBA",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b292e8421047d6871f3198c",
-    "publishedAt": "2026-12-21T14:18:23.000Z",
-    "createdAt": "2026-12-21T17:44:11.688Z",
-    "updatedAt": "2026-12-21T17:44:11.688Z"
-  },
-  {
-    "id": "bafd78dac84d21f0",
-    "title": "Финал главного турнира сборных в женском теннисе будет проходить в США",
-    "sport": "Теннис",
-    "category": "Теннис",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/81/337978598256812.jpeg",
-    "teaser": "Финал главного турнира сборных в женском теннисе будет проходить в США",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2924da4d51c4d79c1a8a18",
-    "publishedAt": "2026-12-21T13:38:33.000Z",
-    "createdAt": "2026-12-21T17:44:12.641Z",
-    "updatedAt": "2026-12-21T17:44:12.641Z"
+    "createdAt": "2026-12-22T00:16:15.659Z",
+    "updatedAt": "2026-12-22T00:16:15.659Z"
   },
   {
     "id": "6b460b27ed1ec7b7",
@@ -108,22 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b29207028178b295b8d042f",
     "publishedAt": "2026-12-21T13:21:04.000Z",
-    "createdAt": "2026-12-21T17:44:10.741Z",
-    "updatedAt": "2026-12-21T17:44:10.741Z"
-  },
-  {
-    "id": "a0d121322a8fdcae",
-    "title": "Махачев рассказал, как готовится к первому поединку в лиге Халка Хогана",
-    "sport": "Единоборства",
-    "category": "Единоборства",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/65/087978566357656.jpeg",
-    "teaser": "Махачев рассказал, как готовится к первому поединку в лиге Халка Хогана",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b291ab9d7fc2c1a06d12c31",
-    "publishedAt": "2026-12-21T12:42:14.000Z",
-    "createdAt": "2026-12-21T17:44:14.644Z",
-    "updatedAt": "2026-12-21T17:44:14.644Z"
+    "createdAt": "2026-12-22T00:16:17.679Z",
+    "updatedAt": "2026-12-22T00:16:17.679Z"
   },
   {
     "id": "c14da86a461c05a3",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b29156045838260394bf254",
     "publishedAt": "2026-12-21T12:31:31.000Z",
-    "createdAt": "2026-12-21T17:44:13.644Z",
-    "updatedAt": "2026-12-21T17:44:13.644Z"
+    "createdAt": "2026-12-22T00:16:16.664Z",
+    "updatedAt": "2026-12-22T00:16:16.664Z"
   }
 ]
