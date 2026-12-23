@@ -1,5 +1,89 @@
 [
   {
+    "id": "cfe86d5a6990d095",
+    "title": "Кириленко стал кандидатом на включение в Зал славы баскетбола",
+    "sport": "Баскетбол",
+    "category": "Баскетбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/05/267980149439054.jpeg",
+    "teaser": "Кириленко стал кандидатом на включение в Зал славы баскетбола",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2b82e0fb0aff0c5a6351c7",
+    "publishedAt": "2026-12-23T08:49:11.000Z",
+    "createdAt": "2026-12-23T09:43:45.748Z",
+    "updatedAt": "2026-12-23T09:43:45.748Z"
+  },
+  {
+    "id": "03b660b48630c606",
+    "title": "Камила Валиева выступит в ледовом шоу в Италии",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/27/967980116183278.jpeg",
+    "teaser": "Камила Валиева выступит в ледовом шоу в Италии",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2b7a951911038eece9681f",
+    "publishedAt": "2026-12-23T08:08:13.000Z",
+    "createdAt": "2026-12-23T09:43:46.712Z",
+    "updatedAt": "2026-12-23T09:43:46.712Z"
+  },
+  {
+    "id": "c05afcd92d13d2bd",
+    "title": "Панарин набрал четыре результативных очка в матче НХЛ с 12 голами",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/98/237980092334984.jpeg",
+    "teaser": "Панарин набрал четыре результативных очка в матче НХЛ с 12 голами",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2b70da1f9d619557617d1d",
+    "publishedAt": "2026-12-23T07:25:54.000Z",
+    "createdAt": "2026-12-23T09:43:48.635Z",
+    "updatedAt": "2026-12-23T09:43:48.635Z"
+  },
+  {
+    "id": "70e5bcbc9286e0e4",
+    "title": "Чемпионку Олимпиады, сестру Нюши выписали из больницы после пожара",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/46/077980088028460.jpeg",
+    "teaser": "Чемпионку Олимпиады, сестру Нюши выписали из больницы после пожара",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2b6c1625aa3b7fef709f16",
+    "publishedAt": "2026-12-23T07:22:25.000Z",
+    "createdAt": "2026-12-23T09:43:47.690Z",
+    "updatedAt": "2026-12-23T09:43:47.690Z"
+  },
+  {
+    "id": "f3285166ed9c0b51",
+    "title": "Обладатель Кубка Стэнли из России установил антирекорд клуба НХЛ",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/78/967980075536788.jpeg",
+    "teaser": "Обладатель Кубка Стэнли из России установил антирекорд клуба НХЛ",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2b656aa67a3a9801d30cc6",
+    "publishedAt": "2026-12-23T07:12:17.000Z",
+    "createdAt": "2026-12-23T09:43:49.582Z",
+    "updatedAt": "2026-12-23T09:43:49.582Z"
+  },
+  {
+    "id": "f6e40a76d3ce80fa",
+    "title": "Как бизнес помогает создавать спортивные события мирового уровня в России",
+    "sport": "Теннис",
+    "category": "Теннис",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/04/527979470159041.jpeg",
+    "teaser": "Как бизнес помогает создавать спортивные события мирового уровня в России",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2a7e7bf173a11c0317ef52",
+    "publishedAt": "2026-12-23T06:00:48.000Z",
+    "createdAt": "2026-12-23T09:43:50.519Z",
+    "updatedAt": "2026-12-23T09:43:50.519Z"
+  },
+  {
     "id": "86839a4eaedf80d1",
     "title": "«Динамо» обыграло «Спартак» в московском дерби КХЛ",
     "sport": "Хоккей",
@@ -10,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2ac721a94ce458a5b76a22",
     "publishedAt": "2026-12-22T19:13:18.000Z",
-    "createdAt": "2026-12-23T02:01:01.833Z",
-    "updatedAt": "2026-12-23T02:01:01.833Z"
+    "createdAt": "2026-12-23T09:43:51.454Z",
+    "updatedAt": "2026-12-23T09:43:51.454Z"
   },
   {
     "id": "c06688f65a25a088",
@@ -24,8 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2abb846fcf5e35d7778bac",
     "publishedAt": "2026-12-22T18:36:02.000Z",
-    "createdAt": "2026-12-23T02:01:02.878Z",
-    "updatedAt": "2026-12-23T02:01:02.878Z"
+    "createdAt": "2026-12-23T09:43:52.646Z",
+    "updatedAt": "2026-12-23T09:43:52.646Z"
   },
   {
     "id": "7f9e5f1c4675d69f",
@@ -38,22 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2aaf02fee0f0d4f6f75bb1",
     "publishedAt": "2026-12-22T17:35:38.000Z",
-    "createdAt": "2026-12-23T02:01:03.925Z",
-    "updatedAt": "2026-12-23T02:01:03.925Z"
-  },
-  {
-    "id": "d0ff5e9a7819fab5",
-    "title": "Входившего в топ-200 японского теннисиста дисквалифицировали на семь лет",
-    "sport": "Теннис",
-    "category": "Теннис",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/10/427979539376107.jpeg",
-    "teaser": "Входившего в топ-200 японского теннисиста дисквалифицировали на семь лет",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2a996bb04edc9d0a11953b",
-    "publishedAt": "2026-12-22T16:40:33.000Z",
-    "createdAt": "2026-12-23T02:01:06.035Z",
-    "updatedAt": "2026-12-23T02:01:06.035Z"
+    "createdAt": "2026-12-23T09:43:53.681Z",
+    "updatedAt": "2026-12-23T09:43:53.681Z"
   },
   {
     "id": "baa60b6c452c3d1c",
@@ -66,77 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2a9be9ba667097ecf420b9",
     "publishedAt": "2026-12-22T16:08:38.000Z",
-    "createdAt": "2026-12-23T02:01:04.955Z",
-    "updatedAt": "2026-12-23T02:01:04.955Z"
-  },
-  {
-    "id": "3e2c36f79ce9d7ca",
-    "title": "Экс-главу IIHF Фазеля ввели в Зал славы отечественного хоккея",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/78/167979527199784.jpeg",
-    "teaser": "Экс-главу IIHF Фазеля ввели в Зал славы отечественного хоккея",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2a9499ba667097ecf42079",
-    "publishedAt": "2026-12-22T15:28:10.000Z",
-    "createdAt": "2026-12-23T02:01:08.182Z",
-    "updatedAt": "2026-12-23T02:01:08.182Z"
-  },
-  {
-    "id": "f33e15bcc0032dc6",
-    "title": "Устроивший драку в финале ЧМ-2026 футболист стал атлетом года в Аргентине",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/67/667979504341671.jpeg",
-    "teaser": "Устроивший драку в финале ЧМ-2026 футболист стал атлетом года в Аргентине",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2a87150e9d97c251735b53",
-    "publishedAt": "2026-12-22T14:45:27.000Z",
-    "createdAt": "2026-12-23T02:01:09.160Z",
-    "updatedAt": "2026-12-23T02:01:09.160Z"
-  },
-  {
-    "id": "ef1a9296c95144c9",
-    "title": "Российскую чемпионку мира по ММА временно отстранили за допинг",
-    "sport": "Единоборства",
-    "category": "Единоборства",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/40/417979486632409.jpeg",
-    "teaser": "Российскую чемпионку мира по ММА временно отстранили за допинг",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2a7e5a4d48f97b26998003",
-    "publishedAt": "2026-12-22T14:13:08.000Z",
-    "createdAt": "2026-12-23T02:01:11.261Z",
-    "updatedAt": "2026-12-23T02:01:11.261Z"
-  },
-  {
-    "id": "6de747aaead26d57",
-    "title": "Госдума отклонила законопроект о продаже пива на стадионах",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/30/207979467313306.jpeg",
-    "teaser": "Госдума отклонила законопроект о продаже пива на стадионах",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2a7a4fa8b195e69bede369",
-    "publishedAt": "2026-12-22T13:44:44.000Z",
-    "createdAt": "2026-12-23T02:01:10.207Z",
-    "updatedAt": "2026-12-23T02:01:10.207Z"
-  },
-  {
-    "id": "4264fc0c7030a8af",
-    "title": "80 лет отечественного хоккея. Главные события в истории",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/72/857978547501727.jpeg",
-    "teaser": "80 лет отечественного хоккея. Главные события в истории",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b0d4ea5b5157be9158d9699",
-    "publishedAt": "2026-12-22T07:25:23.000Z",
-    "createdAt": "2026-12-23T02:01:07.173Z",
-    "updatedAt": "2026-12-23T02:01:07.173Z"
+    "createdAt": "2026-12-23T09:43:54.682Z",
+    "updatedAt": "2026-12-23T09:43:54.682Z"
   }
 ]
