@@ -1,114 +1,114 @@
 [
   {
-    "id": 1798137073024,
+    "id": 1798154583291,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Арнетт Гарденс",
+      "name": "Металлург Магнитогорск",
       "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 80
-    },
-    "prediction": "Тотал (3) Б",
-    "odds": 2,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798137073025,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Хеверле Лёвен",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 89
-    },
-    "prediction": "Индивидуальный тотал «Вестерло» больше (1)",
-    "odds": 1.72,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798137073026,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Йорк Никс",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 83
-    },
-    "prediction": "Тотал (211.5) Б",
-    "odds": 1.65,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798137073027,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Астон Вилла",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 80
-    },
-    "prediction": "Фора 1 (0)",
-    "odds": 1.6,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798137073028,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Монтего Бэй",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 88
-    },
-    "prediction": "Индивидуальный тотал «Тру-Джуса» больше (1)",
-    "odds": 1.68,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798137073029,
-    "eventName": "Брюгге — Шарлеруа",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Roman Kuzmin",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/2022/06/dm6iXJyM9E4.png?width=60",
-      "status": "expert",
-      "winRate": 81
-    },
-    "prediction": "Победа 1",
-    "odds": 1.38,
-    "comment": "Брюгге — фаворит матча против Шарлеруа: победа хозяев котируется за 1.38. Ожидаемый тотал встречи — около 3.5 голов.",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798137073030,
-    "eventName": "Бали Юнайтед — Персебая",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Bet Monster",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/uploads/2026/11/photo2026-11-1516-22-19-rb-webp-f9a0a6fddb79-6df10143d14c.webp?width=60",
       "status": "expert",
       "winRate": 87
     },
-    "prediction": "П1",
-    "odds": 1.59,
-    "comment": "Бали Юнайтед занимает пятое место в чемпионате, забив 36 мячей за 16 туров. Команда не проигрывает на протяжении шести домашних матчей. Персебая находится на 16-й позиции, проиграла пять последних встреч и забивает в среднем всего 0,75 гола за игру. В восьми последних очных противостояниях Бали Юнайтед одержал шесть побед. Учитывая преимущество домашнего поля и низкую результативность гостей, ожидаю победу хозяев без выхода за пределы пяти забитых мячей.",
+    "prediction": "Ничья",
+    "odds": 4.2,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798154583293,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Ак Барс",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 68
+    },
+    "prediction": "Ничья",
+    "odds": 4.3,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798154583294,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Полиция Ханоя",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 76
+    },
+    "prediction": "Индивидуальный тотал 1 Больше (1.5)",
+    "odds": 1.35,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798154583295,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Дерби Академи",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 75
+    },
+    "prediction": "«Онз Креатёр» не проиграет (Х2)",
+    "odds": 1.69,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798154583296,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Маккаби Нетания",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 69
+    },
+    "prediction": "Тотал (3.5) М",
+    "odds": 1.85,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798154583297,
+    "eventName": "Ньюкасл Юнайтед — Манчестер Сити",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "profibets profibets",
+      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/2026/08/logo-rb-webp-6a79ca6c62514-6a79ca6cb2edd.webp?width=60",
+      "status": "expert",
+      "winRate": 70
+    },
+    "prediction": "1 тайм ТМ (1,5)",
+    "odds": 1.68,
+    "comment": "Изучаем статистику выступления команд. Ньюкасл Юнайтед в восьми последних домашних встречах играл на тотал больше 1,5 в первом тайме в шести матчах. Манчестер Сити, в свою очередь, на выезде в одиннадцати последних встречах игра на тотал меньше 1,5 в девяти матчах. Так что мы имеем 75 и 82 процентов наступления тотал меньше 1,5. При коэффициенте 1,68 мы получаем более чем 25-ти процентный перевес над букмекерской линией. Так что ставим на тотал меньше 1,5 в первом тайме.",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798154583298,
+    "eventName": "Лос — Анджелес Лейкерс - Филадельфия Сиксерс",
+    "discipline": "Баскетбол",
+    "tournament": "НБА",
+    "expert": {
+      "name": "DODima Ogay",
+      "avatar": "https://bookmaker-ratings.ru/static/images/badges/novice-letter.svg?v=09122026",
+      "status": "expert",
+      "winRate": 78
+    },
+    "prediction": "Победа 1",
+    "odds": 1.66,
+    "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   }
 ]
