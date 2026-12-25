@@ -1,90 +1,6 @@
 [
   {
-    "id": "c1dcea34a41c4c93",
-    "title": "Умер считавший себя колдуном бывший вратарь трех «Динамо» Бабарико",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/05/227981118708055.jpeg",
-    "teaser": "Умер считавший себя колдуном бывший вратарь трех «Динамо» Бабарико",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2d015e954b47529d71f9ef",
-    "publishedAt": "2026-12-24T23:24:27.725Z",
-    "createdAt": "2026-12-24T23:24:27.725Z",
-    "updatedAt": "2026-12-24T23:24:27.725Z"
-  },
-  {
-    "id": "5cc3a611c5aebd23",
-    "title": "Английский клуб нашел замену лечащемуся от рака тренеру",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/52/027981234124526.jpeg",
-    "teaser": "Английский клуб нашел замену лечащемуся от рака тренеру",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2d2c6c12f4e2798969e2ee",
-    "publishedAt": "2026-12-24T23:24:15.973Z",
-    "createdAt": "2026-12-24T23:24:15.974Z",
-    "updatedAt": "2026-12-24T23:24:15.974Z"
-  },
-  {
-    "id": "351067dc91849575",
-    "title": "Дело о наркотиках и удар ножом. Главные скандалы Квинси Промеса",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/94/227980274635946.jpeg",
-    "teaser": "Дело о наркотиках и удар ножом. Главные скандалы Квинси Промеса",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2bb78424f222afed921b65",
-    "publishedAt": "2026-12-24T23:24:04.272Z",
-    "createdAt": "2026-12-24T23:24:04.273Z",
-    "updatedAt": "2026-12-24T23:24:04.273Z"
-  },
-  {
-    "id": "2577efcbd39f9ac4",
-    "title": "Российские дзюдоисты не поедут на турнир в Париж из-за санкций ЕС",
-    "sport": "Единоборства",
-    "category": "Единоборства",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/13/167981181004139.png",
-    "teaser": "Российские дзюдоисты не поедут на турнир в Париж из-за санкций ЕС",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2d1a8379dd0a7888334358",
-    "publishedAt": "2026-12-24T23:23:53.741Z",
-    "createdAt": "2026-12-24T23:23:53.742Z",
-    "updatedAt": "2026-12-24T23:23:53.742Z"
-  },
-  {
-    "id": "9643b9a1b39baaa3",
-    "title": "«Динамо» продлило контракт с дважды обыгравшим «Спартак» вратарем",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/20/027981251781209.png",
-    "teaser": "«Динамо» продлило контракт с дважды обыгравшим «Спартак» вратарем",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2d363b65232a8ca3d98c2b",
-    "publishedAt": "2026-12-24T23:23:43.211Z",
-    "createdAt": "2026-12-24T23:23:43.211Z",
-    "updatedAt": "2026-12-24T23:23:43.211Z"
-  },
-  {
-    "id": "0d05f39d91abd682",
-    "title": "Единственный чемпион мира по дзюдо из Африки умер в 48 лет",
-    "sport": "Единоборства",
-    "category": "Единоборства",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/68/907981313651685.png",
-    "teaser": "Единственный чемпион мира по дзюдо из Африки умер в 48 лет",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2d4d41bd7bb2632c8f9be8",
-    "publishedAt": "2026-12-24T23:23:32.677Z",
-    "createdAt": "2026-12-24T23:23:32.678Z",
-    "updatedAt": "2026-12-24T23:23:32.678Z"
-  },
-  {
-    "id": "03fb94c94fec3033",
+    "id": "1d0a2b29c0a38331",
     "title": "Хоккеист заменившей Россию Норвегии покинул лед на носилках перед МЧМ",
     "sport": "Хоккей",
     "category": "Хоккей",
@@ -93,9 +9,9 @@
     "fullContent": "",
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2d6572ec7b849253fa5de4",
-    "publishedAt": "2026-12-24T23:23:20.928Z",
-    "createdAt": "2026-12-24T23:23:20.930Z",
-    "updatedAt": "2026-12-24T23:23:20.930Z"
+    "publishedAt": "2026-12-24T19:08:45.000Z",
+    "createdAt": "2026-12-25T05:23:25.894Z",
+    "updatedAt": "2026-12-25T05:23:25.894Z"
   },
   {
     "id": "01e65bde5e413ccd",
@@ -108,8 +24,22 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2d5310d9a792bae26aed18",
     "publishedAt": "2026-12-24T18:05:57.000Z",
-    "createdAt": "2026-12-24T23:23:22.152Z",
-    "updatedAt": "2026-12-24T23:23:22.152Z"
+    "createdAt": "2026-12-25T05:23:26.900Z",
+    "updatedAt": "2026-12-25T05:23:26.900Z"
+  },
+  {
+    "id": "d9e7b0fbe94a8bf1",
+    "title": "Единственный чемпион мира по дзюдо из Африки умер в 48 лет",
+    "sport": "Единоборства",
+    "category": "Единоборства",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/68/907981313651685.png",
+    "teaser": "Единственный чемпион мира по дзюдо из Африки умер в 48 лет",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2d4d41bd7bb2632c8f9be8",
+    "publishedAt": "2026-12-24T17:56:36.000Z",
+    "createdAt": "2026-12-25T05:23:27.782Z",
+    "updatedAt": "2026-12-25T05:23:27.782Z"
   },
   {
     "id": "0d6ca84726cb4e80",
@@ -122,8 +52,36 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2d3ec54ef941e02660b394",
     "publishedAt": "2026-12-24T16:06:41.000Z",
-    "createdAt": "2026-12-24T23:24:05.445Z",
-    "updatedAt": "2026-12-24T23:24:05.445Z"
+    "createdAt": "2026-12-25T05:23:31.617Z",
+    "updatedAt": "2026-12-25T05:23:31.617Z"
+  },
+  {
+    "id": "6a46028fd267bfd3",
+    "title": "«Динамо» продлило контракт с дважды обыгравшим «Спартак» вратарем",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/20/027981251781209.png",
+    "teaser": "«Динамо» продлило контракт с дважды обыгравшим «Спартак» вратарем",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2d363b65232a8ca3d98c2b",
+    "publishedAt": "2026-12-24T15:45:19.000Z",
+    "createdAt": "2026-12-25T05:23:28.726Z",
+    "updatedAt": "2026-12-25T05:23:28.726Z"
+  },
+  {
+    "id": "f6220133957bb60f",
+    "title": "Английский клуб нашел замену лечащемуся от рака тренеру",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/52/027981234124526.jpeg",
+    "teaser": "Английский клуб нашел замену лечащемуся от рака тренеру",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2d2c6c12f4e2798969e2ee",
+    "publishedAt": "2026-12-24T14:52:34.000Z",
+    "createdAt": "2026-12-25T05:23:32.614Z",
+    "updatedAt": "2026-12-25T05:23:32.614Z"
   },
   {
     "id": "436df2ba3a356785",
@@ -136,7 +94,49 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2d16e1421deb4c0bffffe6",
     "publishedAt": "2026-12-24T13:37:54.000Z",
-    "createdAt": "2026-12-24T23:24:17.204Z",
-    "updatedAt": "2026-12-24T23:24:17.204Z"
+    "createdAt": "2026-12-25T05:23:33.613Z",
+    "updatedAt": "2026-12-25T05:23:33.613Z"
+  },
+  {
+    "id": "08095e83c280b386",
+    "title": "Российские дзюдоисты не поедут на турнир в Париж из-за санкций ЕС",
+    "sport": "Единоборства",
+    "category": "Единоборства",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/9/13/167981181004139.png",
+    "teaser": "Российские дзюдоисты не поедут на турнир в Париж из-за санкций ЕС",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2d1a8379dd0a7888334358",
+    "publishedAt": "2026-12-24T13:32:49.000Z",
+    "createdAt": "2026-12-25T05:23:29.736Z",
+    "updatedAt": "2026-12-25T05:23:29.736Z"
+  },
+  {
+    "id": "39773aaff5e0334c",
+    "title": "Умер считавший себя колдуном бывший вратарь трех «Динамо» Бабарико",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/05/227981118708055.jpeg",
+    "teaser": "Умер считавший себя колдуном бывший вратарь трех «Динамо» Бабарико",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2d015e954b47529d71f9ef",
+    "publishedAt": "2026-12-24T12:12:34.000Z",
+    "createdAt": "2026-12-25T05:23:34.610Z",
+    "updatedAt": "2026-12-25T05:23:34.610Z"
+  },
+  {
+    "id": "fe268149fbe5c6c5",
+    "title": "Дело о наркотиках и удар ножом. Главные скандалы Квинси Промеса",
+    "sport": "Футбол",
+    "category": "Футбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/94/227980274635946.jpeg",
+    "teaser": "Дело о наркотиках и удар ножом. Главные скандалы Квинси Промеса",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2bb78424f222afed921b65",
+    "publishedAt": "2026-12-23T21:00:50.000Z",
+    "createdAt": "2026-12-25T05:23:30.620Z",
+    "updatedAt": "2026-12-25T05:23:30.620Z"
   }
 ]

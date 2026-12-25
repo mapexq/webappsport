@@ -1,22 +1,22 @@
 [
   {
-    "id": 1798154583291,
+    "id": 1798176197553,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Металлург Магнитогорск",
+      "name": "Хапоэль Иерусалим",
       "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
       "status": "expert",
-      "winRate": 87
+      "winRate": 84
     },
-    "prediction": "Ничья",
-    "odds": 4.2,
+    "prediction": "Тотал 1-го тайма (0.5) Б",
+    "odds": 1.35,
     "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798154583293,
+    "id": 1798176197554,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
@@ -32,7 +32,23 @@
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798154583294,
+    "id": 1798176197555,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Металлург Магнитогорск",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 87
+    },
+    "prediction": "Ничья",
+    "odds": 4.2,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798176197556,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
@@ -48,66 +64,34 @@
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798154583295,
-    "eventName": "Матч",
+    "id": 1798176197557,
+    "eventName": "Цидат Ф — Арифуллина А",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Дерби Академи",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 75
-    },
-    "prediction": "«Онз Креатёр» не проиграет (Х2)",
-    "odds": 1.69,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798154583296,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Маккаби Нетания",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "name": "ВБВлад Болховской",
+      "avatar": "https://bookmaker-ratings.ru/static/images/badges/novice-letter.svg?v=09122026",
       "status": "expert",
       "winRate": 69
     },
-    "prediction": "Тотал (3.5) М",
-    "odds": 1.85,
-    "comment": "Комментарий к прогнозу",
+    "prediction": "Победа 2",
+    "odds": 1.64,
+    "comment": "Ариффулина не будет сливать матч , а без слива она на классс сильнее",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798154583297,
-    "eventName": "Ньюкасл Юнайтед — Манчестер Сити",
-    "discipline": "Футбол",
+    "id": 1798176197558,
+    "eventName": "Магнитка Магнитогорск — Динамо СПб",
+    "discipline": "Хоккей",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "profibets profibets",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/2026/08/logo-rb-webp-6a79ca6c62514-6a79ca6cb2edd.webp?width=60",
-      "status": "expert",
-      "winRate": 70
-    },
-    "prediction": "1 тайм ТМ (1,5)",
-    "odds": 1.68,
-    "comment": "Изучаем статистику выступления команд. Ньюкасл Юнайтед в восьми последних домашних встречах играл на тотал больше 1,5 в первом тайме в шести матчах. Манчестер Сити, в свою очередь, на выезде в одиннадцати последних встречах игра на тотал меньше 1,5 в девяти матчах. Так что мы имеем 75 и 82 процентов наступления тотал меньше 1,5. При коэффициенте 1,68 мы получаем более чем 25-ти процентный перевес над букмекерской линией. Так что ставим на тотал меньше 1,5 в первом тайме.",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798154583298,
-    "eventName": "Лос — Анджелес Лейкерс - Филадельфия Сиксерс",
-    "discipline": "Баскетбол",
-    "tournament": "НБА",
-    "expert": {
-      "name": "DODima Ogay",
+      "name": "ИСИрина Савченко",
       "avatar": "https://bookmaker-ratings.ru/static/images/badges/novice-letter.svg?v=09122026",
       "status": "expert",
-      "winRate": 78
+      "winRate": 80
     },
-    "prediction": "Победа 1",
-    "odds": 1.66,
+    "prediction": "Победа 2",
+    "odds": 2.45,
     "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   }
