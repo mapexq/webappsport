@@ -1,6 +1,6 @@
 [
   {
-    "id": 1798262383011,
+    "id": 1798288967996,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
@@ -10,109 +10,93 @@
       "status": "expert",
       "winRate": 80
     },
-    "prediction": "Тотал (2.5) Б",
-    "odds": 1.82,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798262383012,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Салават Юлаев",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 76
-    },
-    "prediction": "1Х",
-    "odds": 1.5,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798262383013,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Сахалинские Акулы",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 79
-    },
-    "prediction": "Тотал (3.5) Б",
-    "odds": 1.31,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798262383014,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Тоттенхэм Хотспур",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 78
-    },
-    "prediction": "Тотал первого тайма больше (1)",
-    "odds": 1.7,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798262383015,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Крылья Советов",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 83
-    },
-    "prediction": "Фора 1 (-1.5)",
-    "odds": 1.55,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798262383016,
-    "eventName": "Динамо Владивосток — Енисей",
-    "discipline": "Баскетбол",
-    "tournament": "НБА",
-    "expert": {
-      "name": "Олег Задонский",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/uploads/2026/10/img-20260823-wa0014-rb-webp-bbaaffbd250e-19eb7f644aaf.webp?width=60",
-      "status": "expert",
-      "winRate": 89
-    },
-    "prediction": "Победа 2",
-    "odds": 1.56,
-    "comment": "Во Владивостоке Динамо постарается реабилитироваться за разгомное поражение в прошлом туре от питерского Зенита и дать бой красноярскому Енисею! Хозяева после прекрасного дебюта в Лиге скатываются все ниже по таблице, в отличие от гостей! Мой прогноз победа Енисея, у него более сбалансированная игра и состав команды!",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798262383017,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "САСергей Антонененко",
-      "avatar": "https://bookmaker-ratings.ru/static/images/badges/novice-letter.svg?v=09122026",
-      "status": "expert",
-      "winRate": 82
-    },
-    "prediction": "Победа 1",
+    "prediction": "Тотал (10.5) М (угловые)",
     "odds": 1.57,
     "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798262383018,
+    "id": 1798288967998,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Астон Вилла",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 80
+    },
+    "prediction": "Тотал (4.5) Б (жёлтые карточки)",
+    "odds": 2.1,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798288967999,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Астон Вилла",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 80
+    },
+    "prediction": "Индивидуальный тотал 2 Больше (1.5)",
+    "odds": 2.58,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798288968000,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Бракли Таун",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 86
+    },
+    "prediction": "Тотал 1-го тайма (1.5) М",
+    "odds": 1.48,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798288968001,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Астон Вилла",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "status": "expert",
+      "winRate": 80
+    },
+    "prediction": "Тотал (2.5) М",
+    "odds": 2,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798288968002,
+    "eventName": "Матч",
+    "discipline": "Футбол",
+    "tournament": "Чемпионат",
+    "expert": {
+      "name": "Александр Чаплинский",
+      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/uploads/2026/12/2026-12-2615-19-22-rb-webp-581ffa95b4a4-a9e59e238bf2.webp?width=60",
+      "status": "expert",
+      "winRate": 78
+    },
+    "prediction": "Победа 2",
+    "odds": 1.63,
+    "comment": "Комментарий к прогнозу",
+    "source": "Sports Analytics Pro"
+  },
+  {
+    "id": 1798288968003,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
