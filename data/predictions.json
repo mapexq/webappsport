@@ -1,114 +1,82 @@
 [
   {
-    "id": 1798288967996,
+    "id": 1798307851104,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Астон Вилла",
+      "name": "Дерби Академи",
       "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
       "status": "expert",
-      "winRate": 80
+      "winRate": 75
     },
-    "prediction": "Тотал (10.5) М (угловые)",
-    "odds": 1.57,
+    "prediction": "Тотал 1-го тайма (1) Б",
+    "odds": 2.75,
     "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798288967998,
+    "id": 1798307851105,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Астон Вилла",
+      "name": "Этуаль Спортив",
       "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
       "status": "expert",
-      "winRate": 80
+      "winRate": 79
     },
-    "prediction": "Тотал (4.5) Б (жёлтые карточки)",
-    "odds": 2.1,
+    "prediction": "Тотал больше (2)",
+    "odds": 1.77,
     "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798288967999,
+    "id": 1798307851106,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Астон Вилла",
+      "name": "Магреб Атлетик",
       "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
       "status": "expert",
-      "winRate": 80
+      "winRate": 69
     },
-    "prediction": "Индивидуальный тотал 2 Больше (1.5)",
-    "odds": 2.58,
+    "prediction": "Тотал (2.5) Б",
+    "odds": 2.18,
     "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798288968000,
-    "eventName": "Матч",
+    "id": 1798307851107,
+    "eventName": "Стандард — Юнион Сент-Жиллуаз",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Бракли Таун",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "name": "РЛРоман Лапин",
+      "avatar": "https://bookmaker-ratings.ru/static/images/badges/forecaster-letter.svg?v=09122026",
       "status": "expert",
-      "winRate": 86
-    },
-    "prediction": "Тотал 1-го тайма (1.5) М",
-    "odds": 1.48,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798288968001,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Астон Вилла",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 80
-    },
-    "prediction": "Тотал (2.5) М",
-    "odds": 2,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798288968002,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Александр Чаплинский",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/uploads/2026/12/2026-12-2615-19-22-rb-webp-581ffa95b4a4-a9e59e238bf2.webp?width=60",
-      "status": "expert",
-      "winRate": 78
+      "winRate": 83
     },
     "prediction": "Победа 2",
-    "odds": 1.63,
-    "comment": "Комментарий к прогнозу",
+    "odds": 7.4,
+    "comment": "У Юниона первое место,против 7.40 забитых мячей за 15 игр и всего 10 пропущенных,менее гола за матч",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798288968003,
-    "eventName": "Матч",
-    "discipline": "Футбол",
+    "id": 1798307851108,
+    "eventName": "Баффало Сейбрз — Нью-Джерси Девилз",
+    "discipline": "Хоккей",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Александр Белов",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/uploads/2026/11/rb-webp-c062e066363d-6ae22e246faa.webp?width=60",
+      "name": "Денис Замахин",
+      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/2025/07/Ava-6889f1219856b.png?width=60",
       "status": "expert",
-      "winRate": 89
+      "winRate": 70
     },
-    "prediction": "Обе забьют - Да",
-    "odds": 1.7,
-    "comment": "В 14 из 17 последних матчей команда Мидлсбро забивает во втором тайме. Шеффилд Юнайтед забивает дома в 9 из 10 последних матчей. В последних 6 из 7 поединков на поле Шеффилда команды обменивались голами.",
+    "prediction": "ТБ (6)",
+    "odds": 1.8,
+    "comment": "Команда Линди Раффа ушла на рождественскую паузу на серии из шести побед подряд — это самый длинный действующий победный отрезок в лиге. Перед перерывом «клинки» обыграли дома «Лос-Анджелес» (5:2) и на выезде «Питтсбург» (3:1), а Зак Бенсон становился автором победной шайбы в трех матчах кряду. В защите «Баффало» пропускает в среднем 3,22 шайбы за игру. «Девилз» лидируют в Восточной конференции (27-10-0), но перед паузой уступили в двух встречах подряд. Команда обладает второй по результативности атакой в лиге (3,95 шайбы за игру), а ведущие бомбардиры Джек Хьюз (51 очко) и Нико Хишир (35) стабильно набирают баллы в большинстве. При этом на выезде в Буффало «Нью-Джерси» часто ввязывается в открытый хоккей. Обе команды обладают сильной атакой: «Баффало» находится на пике формы после шести побед подряд, а «Нью-Джерси» забрасывает почти четыре шайбы в среднем за матч. Соперники редко закрываются в обороне, что создает предпосылки для результативной встречи. Ставка: Тотал больше 6 за 1,80.",
     "source": "Sports Analytics Pro"
   }
 ]
