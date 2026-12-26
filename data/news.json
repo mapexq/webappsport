@@ -1,6 +1,48 @@
 [
   {
-    "id": "9f33dda69f519224",
+    "id": "cb35ac17ee643857",
+    "title": "Фигуристка Петросян рассказала о психологических проблемах",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/71/197982921343712.jpeg",
+    "teaser": "Фигуристка Петросян рассказала о психологических проблемах",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2fc26ba42649c01039a607",
+    "publishedAt": "2026-12-26T21:40:27.725Z",
+    "createdAt": "2026-12-26T21:40:27.726Z",
+    "updatedAt": "2026-12-26T21:40:27.726Z"
+  },
+  {
+    "id": "f7fc4ef157d7fd04",
+    "title": "Украинский чемпион ОИ-1992 фигурист Виктор Петренко переехал в Москву",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/38/967982931779388.jpeg",
+    "teaser": "Украинский чемпион ОИ-1992 фигурист Виктор Петренко переехал в Москву",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2fc65f44395b4c69f1b161",
+    "publishedAt": "2026-12-26T21:40:15.742Z",
+    "createdAt": "2026-12-26T21:40:15.743Z",
+    "updatedAt": "2026-12-26T21:40:15.743Z"
+  },
+  {
+    "id": "2df51995dbadbd62",
+    "title": "«Спартак» впервые в истории КХЛ обыграл «Локомотив» всухую",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/14/697982985549140.jpeg",
+    "teaser": "«Спартак» впервые в истории КХЛ обыграл «Локомотив» всухую",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2fdb8fbd1287b6fcafacf0",
+    "publishedAt": "2026-12-26T21:40:03.733Z",
+    "createdAt": "2026-12-26T21:40:03.733Z",
+    "updatedAt": "2026-12-26T21:40:03.733Z"
+  },
+  {
+    "id": "c8a342de562c1e4b",
     "title": "Мирра Андреева заявила, что не придает значения сравнениям с Шараповой",
     "sport": "Теннис",
     "category": "Теннис",
@@ -9,9 +51,37 @@
     "fullContent": "",
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2fee9009067a154783e56d",
-    "publishedAt": "2026-12-26T16:52:34.000Z",
-    "createdAt": "2026-12-26T17:57:40.161Z",
-    "updatedAt": "2026-12-26T17:57:40.161Z"
+    "publishedAt": "2026-12-26T21:39:51.703Z",
+    "createdAt": "2026-12-26T21:39:51.705Z",
+    "updatedAt": "2026-12-26T21:39:51.705Z"
+  },
+  {
+    "id": "2bd079b2dadea486",
+    "title": "Призер ЧМ в тройном прыжке россиянин Люкман Адамс умер в 38 лет",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/21/197983100427217.jpeg",
+    "teaser": "Призер ЧМ в тройном прыжке россиянин Люкман Адамс умер в 38 лет",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b30086544395b4c69f1b185",
+    "publishedAt": "2026-12-26T21:39:39.682Z",
+    "createdAt": "2026-12-26T21:39:39.683Z",
+    "updatedAt": "2026-12-26T21:39:39.683Z"
+  },
+  {
+    "id": "ba0024c20fdefd65",
+    "title": "Уроженец Москвы завершил в лидерах первый день ЧМ по быстрым шахматам",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/60/967983089296600.jpeg",
+    "teaser": "Уроженец Москвы завершил в лидерах первый день ЧМ по быстрым шахматам",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b2ffcff50f93fc791cea0a7",
+    "publishedAt": "2026-12-26T18:30:21.000Z",
+    "createdAt": "2026-12-26T21:39:41.179Z",
+    "updatedAt": "2026-12-26T21:39:41.179Z"
   },
   {
     "id": "0b46e148ed6ed008",
@@ -24,22 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2fe6c209067a154783e567",
     "publishedAt": "2026-12-26T16:20:23.000Z",
-    "createdAt": "2026-12-26T17:57:41.044Z",
-    "updatedAt": "2026-12-26T17:57:41.044Z"
-  },
-  {
-    "id": "64afac4a989e5f54",
-    "title": "«Спартак» впервые в истории КХЛ обыграл «Локомотив» всухую",
-    "sport": "Хоккей",
-    "category": "Хоккей",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/14/697982985549140.jpeg",
-    "teaser": "«Спартак» впервые в истории КХЛ обыграл «Локомотив» всухую",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2fdb8fbd1287b6fcafacf0",
-    "publishedAt": "2026-12-26T15:48:52.000Z",
-    "createdAt": "2026-12-26T17:57:42.154Z",
-    "updatedAt": "2026-12-26T17:57:42.154Z"
+    "createdAt": "2026-12-26T21:39:53.212Z",
+    "updatedAt": "2026-12-26T21:39:53.212Z"
   },
   {
     "id": "cc308accf2a01897",
@@ -52,8 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2fda5ff49f7af09a73db60",
     "publishedAt": "2026-12-26T15:19:19.000Z",
-    "createdAt": "2026-12-26T17:57:43.193Z",
-    "updatedAt": "2026-12-26T17:57:43.193Z"
+    "createdAt": "2026-12-26T21:40:05.221Z",
+    "updatedAt": "2026-12-26T21:40:05.221Z"
   },
   {
     "id": "0b71d6a15da1906e",
@@ -66,36 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b2fca0e4f5b90be5f0fa8c6",
     "publishedAt": "2026-12-26T14:17:02.000Z",
-    "createdAt": "2026-12-26T17:57:45.376Z",
-    "updatedAt": "2026-12-26T17:57:45.376Z"
-  },
-  {
-    "id": "39d76eb6459e951e",
-    "title": "Украинский чемпион ОИ-1992 фигурист Виктор Петренко переехал в Москву",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/38/967982931779388.jpeg",
-    "teaser": "Украинский чемпион ОИ-1992 фигурист Виктор Петренко переехал в Москву",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2fc65f44395b4c69f1b161",
-    "publishedAt": "2026-12-26T14:03:44.000Z",
-    "createdAt": "2026-12-26T17:57:44.288Z",
-    "updatedAt": "2026-12-26T17:57:44.288Z"
-  },
-  {
-    "id": "746c8a9383652240",
-    "title": "Фигуристка Петросян рассказала о психологических проблемах",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/71/197982921343712.jpeg",
-    "teaser": "Фигуристка Петросян рассказала о психологических проблемах",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2fc26ba42649c01039a607",
-    "publishedAt": "2026-12-26T13:45:53.000Z",
-    "createdAt": "2026-12-26T17:57:46.407Z",
-    "updatedAt": "2026-12-26T17:57:46.407Z"
+    "createdAt": "2026-12-26T21:40:17.204Z",
+    "updatedAt": "2026-12-26T21:40:17.204Z"
   },
   {
     "id": "a608f6ad21e3a655",
@@ -108,35 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6ae47e082535738c51e10c58",
     "publishedAt": "2026-12-26T13:05:00.000Z",
-    "createdAt": "2026-12-26T17:57:47.446Z",
-    "updatedAt": "2026-12-26T17:57:47.446Z"
-  },
-  {
-    "id": "20168b9dbb2b2074",
-    "title": "Линдси Вонн допустила возобновление карьеры после девяти операций",
-    "sport": "Другое",
-    "category": "Другие",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/02/807982887301027.jpeg",
-    "teaser": "Линдси Вонн допустила возобновление карьеры после девяти операций",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b16847e8f62e6b593fbd940",
-    "publishedAt": "2026-12-26T12:50:42.000Z",
-    "createdAt": "2026-12-26T17:57:48.484Z",
-    "updatedAt": "2026-12-26T17:57:48.484Z"
-  },
-  {
-    "id": "3bf311bda349ce11",
-    "title": "Акробат рухнул с высоты на лед во время шоу Навки в Москве. Видео",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/54/577982826025545.jpeg",
-    "teaser": "Акробат рухнул с высоты на лед во время шоу Навки в Москве. Видео",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b2f9e1e7142aafe064893ce",
-    "publishedAt": "2026-12-26T11:26:06.000Z",
-    "createdAt": "2026-12-26T17:57:50.394Z",
-    "updatedAt": "2026-12-26T17:57:50.394Z"
+    "createdAt": "2026-12-26T21:40:29.516Z",
+    "updatedAt": "2026-12-26T21:40:29.516Z"
   }
 ]
