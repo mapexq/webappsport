@@ -1,38 +1,6 @@
 [
   {
-    "id": 1798418871462,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Салават Юлаев",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 76
-    },
-    "prediction": "Ничья",
-    "odds": 4.2,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798418871463,
-    "eventName": "Матч",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Бейкерсфилд Кондорс",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
-      "status": "expert",
-      "winRate": 74
-    },
-    "prediction": "Индивидуальный тотал 1 Меньше (2.5)",
-    "odds": 1.83,
-    "comment": "Комментарий к прогнозу",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798418871464,
+    "id": 1798444384626,
     "eventName": "Матч",
     "discipline": "Футбол",
     "tournament": "Чемпионат",
@@ -48,50 +16,34 @@
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798418871465,
-    "eventName": "Матч",
-    "discipline": "Футбол",
+    "id": 1798444384627,
+    "eventName": "Адмирал — Сочи",
+    "discipline": "Хоккей",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "Тоттенхэм Хотспур",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "name": "АПАртем Парнухин",
+      "avatar": "https://bookmaker-ratings.ru/static/images/badges/forecaster-letter.svg?v=09122026",
       "status": "expert",
-      "winRate": 78
+      "winRate": 73
     },
-    "prediction": "Фора 2 (+2)",
-    "odds": 7,
-    "comment": "Комментарий к прогнозу",
+    "prediction": "Фора 1 (-1)",
+    "odds": 2.17,
+    "comment": "думаю, адмирал заберёт, но возможно на ничку наиграют",
     "source": "Sports Analytics Pro"
   },
   {
-    "id": 1798418871466,
-    "eventName": "Эвертон — Манчестер Сити",
-    "discipline": "Футбол",
+    "id": 1798444384628,
+    "eventName": "Динамо Минск — Северсталь",
+    "discipline": "Хоккей",
     "tournament": "Чемпионат",
     "expert": {
-      "name": "ИИ-прогнозы от РБ",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/2026/10/5555555555-rb-webp-62e4674dad48-dc1916dbf1b5.webp?width=60",
+      "name": "Алексей Малахов",
+      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/uploads/2026/11/46bddb3f-3bd9-44c0-b354-69d3cc5815d8-rb-webp-3eefdbfbb1a9-63374bc87286.webp?width=60",
       "status": "expert",
-      "winRate": 83
+      "winRate": 71
     },
-    "prediction": "Обе забьют — да",
-    "odds": 1.66,
-    "comment": "«Эвертон» в последнее время и сам забивает — и даёт сопернику. В 6 из 8 последних игр «Эвертона» голами отличались обе команды. Хозяева поражали ворота соперников в 20 из 25 последних встреч (80%), а пропускали — в 8 подряд. Без пропущенных не обошлось даже в матчах с «Ковентри» (3:1) и «Сандерлендом» (0:2), где команда была явным фаворитом. У «Манчестер Сити» похожая картина: ставка «обе забьют» проходила в 7 выездных играх команды подряд (1:2, 2:1, 1:1, 2:2, 3:1, 2:3, 2:1). Гости огорчали соперников в 12 матчах подряд, причём в 8 из них — по два гола и больше. Пропускал «Манчестер Сити» в 7 выездных играх подряд.",
-    "source": "Sports Analytics Pro"
-  },
-  {
-    "id": 1798418871467,
-    "eventName": "Тоттенхэм Хотспур — Брайтон",
-    "discipline": "Футбол",
-    "tournament": "Чемпионат",
-    "expert": {
-      "name": "Андрей Васильевич",
-      "avatar": "https://static-uploads.prod.bookmaker-ratings.ru/uploads/2026/12/7f8b83e181e88a2eed0d3fd37470b3d8-rb-webp-3cd4b074c1ce-e4cfaa9d23f1.webp?width=60",
-      "status": "expert",
-      "winRate": 77
-    },
-    "prediction": "Фора 2 (+2)",
-    "odds": 7,
+    "prediction": "Победа 1",
+    "odds": 2.1,
     "comment": "Комментарий к прогнозу",
     "source": "Sports Analytics Pro"
   }

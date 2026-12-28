@@ -1,5 +1,47 @@
 [
   {
+    "id": "804228d34f45f3cf",
+    "title": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу",
+    "sport": "Баскетбол",
+    "category": "Баскетбол",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/06/917984409163066.jpeg",
+    "teaser": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b32045a15e4fe091e871a00",
+    "publishedAt": "2026-12-28T07:21:31.000Z",
+    "createdAt": "2026-12-28T07:53:13.434Z",
+    "updatedAt": "2026-12-28T07:53:13.434Z"
+  },
+  {
+    "id": "a342f8baf5d95096",
+    "title": "Российский форвард забросил свою 100-ю шайбу в регулярных чемпионатах НХЛ",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/34/047984385794345.jpeg",
+    "teaser": "Российский форвард забросил свою 100-ю шайбу в регулярных чемпионатах НХЛ",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b31fd32ad859599ed034e4a",
+    "publishedAt": "2026-12-28T07:05:55.000Z",
+    "createdAt": "2026-12-28T07:53:14.549Z",
+    "updatedAt": "2026-12-28T07:53:14.549Z"
+  },
+  {
+    "id": "c9f5bd9725f7abf0",
+    "title": "«Мать фигурного катания». Как в России прощаются с Татьяной Тарасовой",
+    "sport": "Другое",
+    "category": "Фигурное катание",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/14/447983890237142.jpeg",
+    "teaser": "«Мать фигурного катания». Как в России прощаются с Татьяной Тарасовой",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b3122a03cf3450d442c502a",
+    "publishedAt": "2026-12-27T21:00:18.000Z",
+    "createdAt": "2026-12-28T07:53:15.854Z",
+    "updatedAt": "2026-12-28T07:53:15.854Z"
+  },
+  {
     "id": "d60e043b92cce10e",
     "title": "Даниил Медведев проиграл на старте «Турнира шести королей» в Эр-Рияде",
     "sport": "Теннис",
@@ -10,8 +52,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b31515a16e2d296d272df69",
     "publishedAt": "2026-12-27T19:08:49.000Z",
-    "createdAt": "2026-12-28T00:48:03.940Z",
-    "updatedAt": "2026-12-28T00:48:03.940Z"
+    "createdAt": "2026-12-28T07:53:19.341Z",
+    "updatedAt": "2026-12-28T07:53:19.341Z"
   },
   {
     "id": "f64d5e89bda3ec13",
@@ -24,8 +66,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b3116a04f613c221868b2d9",
     "publishedAt": "2026-12-27T19:07:04.000Z",
-    "createdAt": "2026-12-28T00:48:02.826Z",
-    "updatedAt": "2026-12-28T00:48:02.826Z"
+    "createdAt": "2026-12-28T07:53:18.281Z",
+    "updatedAt": "2026-12-28T07:53:18.281Z"
   },
   {
     "id": "d8c3678a5ab34e76",
@@ -38,8 +80,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b315c8baa4a9816dc7438dd",
     "publishedAt": "2026-12-27T18:59:43.000Z",
-    "createdAt": "2026-12-28T00:48:08.138Z",
-    "updatedAt": "2026-12-28T00:48:08.138Z"
+    "createdAt": "2026-12-28T07:53:24.380Z",
+    "updatedAt": "2026-12-28T07:53:24.380Z"
   },
   {
     "id": "0ba60dea3880ab21",
@@ -52,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b3155ae16e2d296d272df77",
     "publishedAt": "2026-12-27T18:32:10.000Z",
-    "createdAt": "2026-12-28T00:48:04.990Z",
-    "updatedAt": "2026-12-28T00:48:04.990Z"
+    "createdAt": "2026-12-28T07:53:20.500Z",
+    "updatedAt": "2026-12-28T07:53:20.500Z"
   },
   {
     "id": "e85f78e8e2e9af48",
@@ -66,36 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b31491c649d7b3cb5979f34",
     "publishedAt": "2026-12-27T18:24:12.000Z",
-    "createdAt": "2026-12-28T00:48:01.832Z",
-    "updatedAt": "2026-12-28T00:48:01.832Z"
-  },
-  {
-    "id": "bbad6483da6945d4",
-    "title": "Российская шахматистка в день рождения вышла в лидеры ЧМ по рапиду",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/5/56/437983924401565.png",
-    "teaser": "Российская шахматистка в день рождения вышла в лидеры ЧМ по рапиду",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b3148bf7f8301054a54f350",
-    "publishedAt": "2026-12-27T17:45:30.000Z",
-    "createdAt": "2026-12-28T00:48:11.036Z",
-    "updatedAt": "2026-12-28T00:48:11.036Z"
-  },
-  {
-    "id": "9e2c7c66230c982c",
-    "title": "Футболист «Челси» сделал рекордный хет-трик и получил травму",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/78/347983907353781.jpeg",
-    "teaser": "Футболист «Челси» сделал рекордный хет-трик и получил травму",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b31437ba42649c01039a6b1",
-    "publishedAt": "2026-12-27T17:12:38.000Z",
-    "createdAt": "2026-12-28T00:48:12.078Z",
-    "updatedAt": "2026-12-28T00:48:12.078Z"
+    "createdAt": "2026-12-28T07:53:17.065Z",
+    "updatedAt": "2026-12-28T07:53:17.065Z"
   },
   {
     "id": "305fb74e20b829cf",
@@ -108,22 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b313c52649d7b3cb5979f1c",
     "publishedAt": "2026-12-27T16:42:55.000Z",
-    "createdAt": "2026-12-28T00:48:06.032Z",
-    "updatedAt": "2026-12-28T00:48:06.032Z"
-  },
-  {
-    "id": "5129347dc229842d",
-    "title": "Путин выразил соболезнования родным Тарасовой",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/08/737983876391088.jpeg",
-    "teaser": "Путин выразил соболезнования родным Тарасовой",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b31358f7f8301054a54f31f",
-    "publishedAt": "2026-12-27T16:04:23.000Z",
-    "createdAt": "2026-12-28T00:48:09.999Z",
-    "updatedAt": "2026-12-28T00:48:09.999Z"
+    "createdAt": "2026-12-28T07:53:21.584Z",
+    "updatedAt": "2026-12-28T07:53:21.584Z"
   },
   {
     "id": "19e5ad28844dc205",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/69df897b9a794721e2269bc0",
     "publishedAt": "2026-12-27T12:00:24.000Z",
-    "createdAt": "2026-12-28T00:48:07.100Z",
-    "updatedAt": "2026-12-28T00:48:07.100Z"
+    "createdAt": "2026-12-28T07:53:23.236Z",
+    "updatedAt": "2026-12-28T07:53:23.236Z"
   }
 ]
