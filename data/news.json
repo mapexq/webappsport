@@ -1,5 +1,89 @@
 [
   {
+    "id": "92740006e920188e",
+    "title": "«Ак Барс» выиграл шестой матч подряд в КХЛ, победив «Локомотив»",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/29/907986560942290.jpeg",
+    "teaser": "«Ак Барс» выиграл шестой матч подряд в КХЛ, победив «Локомотив»",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b355040cc90ec14c83efdc8",
+    "publishedAt": "2026-12-30T18:49:50.000Z",
+    "createdAt": "2026-12-30T21:55:38.890Z",
+    "updatedAt": "2026-12-30T21:55:38.890Z"
+  },
+  {
+    "id": "a912e9ec03678e54",
+    "title": "Махачев узнал соперника по дебютному поединку в борцовской лиге RAF",
+    "sport": "Единоборства",
+    "category": "Единоборства",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/12/017986548058122.jpeg",
+    "teaser": "Махачев узнал соперника по дебютному поединку в борцовской лиге RAF",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b354b085353495ec7c8667e",
+    "publishedAt": "2026-12-30T18:29:48.000Z",
+    "createdAt": "2026-12-30T21:55:37.826Z",
+    "updatedAt": "2026-12-30T21:55:37.826Z"
+  },
+  {
+    "id": "1bc655a0ec24500a",
+    "title": "Алькарас победил Зверева в матче за 3-е место на «Турнире шести королей»",
+    "sport": "Теннис",
+    "category": "Теннис",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/94/117986531880944.jpeg",
+    "teaser": "Алькарас победил Зверева в матче за 3-е место на «Турнире шести королей»",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b3544846cb806374a5ba0f5",
+    "publishedAt": "2026-12-30T18:01:01.000Z",
+    "createdAt": "2026-12-30T21:55:41.959Z",
+    "updatedAt": "2026-12-30T21:55:41.959Z"
+  },
+  {
+    "id": "5710cec4c3c6210d",
+    "title": "Магнус Карлсен в десятый раз выиграл чемпионат мира по блицу",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/2/47/567986466576472.jpeg",
+    "teaser": "Магнус Карлсен в десятый раз выиграл чемпионат мира по блицу",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b352b1f6cb806374a5ba0d7",
+    "publishedAt": "2026-12-30T17:50:27.000Z",
+    "createdAt": "2026-12-30T21:55:39.949Z",
+    "updatedAt": "2026-12-30T21:55:39.949Z"
+  },
+  {
+    "id": "a79448fcdd92cd34",
+    "title": "11-летняя британская шахматистка проиграла в финале ЧМ по блицу",
+    "sport": "Другое",
+    "category": "Другие",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/3/54/927986477007543.jpeg",
+    "teaser": "11-летняя британская шахматистка проиграла в финале ЧМ по блицу",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b352f693434474924d24aa6",
+    "publishedAt": "2026-12-30T17:34:43.000Z",
+    "createdAt": "2026-12-30T21:55:41.009Z",
+    "updatedAt": "2026-12-30T21:55:41.009Z"
+  },
+  {
+    "id": "56980b8b29d5ccd7",
+    "title": "«Металлург» впервые проиграл в КХЛ после назначения нового тренера",
+    "sport": "Хоккей",
+    "category": "Хоккей",
+    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/80/797986478310807.jpeg",
+    "teaser": "«Металлург» впервые проиграл в КХЛ после назначения нового тренера",
+    "fullContent": "",
+    "sourceName": "РБК Спорт",
+    "sourceUrl": "https://sportrbc.ru/news/6b352cea24c6b7dcf661ddc9",
+    "publishedAt": "2026-12-30T16:17:16.000Z",
+    "createdAt": "2026-12-30T21:55:43.995Z",
+    "updatedAt": "2026-12-30T21:55:43.995Z"
+  },
+  {
     "id": "e9de7857216c3e75",
     "title": "Глава РФС сообщил о готовности Инфантино и Чеферина приехать в Россию",
     "sport": "Футбол",
@@ -10,8 +94,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b351e219ad1c22317fbcd64",
     "publishedAt": "2026-12-30T15:19:10.000Z",
-    "createdAt": "2026-12-30T15:54:45.694Z",
-    "updatedAt": "2026-12-30T15:54:45.694Z"
+    "createdAt": "2026-12-30T21:55:45.014Z",
+    "updatedAt": "2026-12-30T21:55:45.014Z"
   },
   {
     "id": "126bf258cd68f2bd",
@@ -24,22 +108,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b35105db7639e1e583fb399",
     "publishedAt": "2026-12-30T14:29:28.000Z",
-    "createdAt": "2026-12-30T15:54:47.789Z",
-    "updatedAt": "2026-12-30T15:54:47.789Z"
-  },
-  {
-    "id": "fb111345ee1d683f",
-    "title": "Британская шахматистка в 11 лет вышла в полуфинал ЧМ по блицу",
-    "sport": "Другое",
-    "category": "Другие",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/4/48/507986389817484.jpeg",
-    "teaser": "Британская шахматистка в 11 лет вышла в полуфинал ЧМ по блицу",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b350d3ff335868121865849",
-    "publishedAt": "2026-12-30T14:22:24.000Z",
-    "createdAt": "2026-12-30T15:54:46.778Z",
-    "updatedAt": "2026-12-30T15:54:46.778Z"
+    "createdAt": "2026-12-30T21:55:46.133Z",
+    "updatedAt": "2026-12-30T21:55:46.133Z"
   },
   {
     "id": "4deb72b97abe35e1",
@@ -52,78 +122,8 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b35038be4f4980080c8f44e",
     "publishedAt": "2026-12-30T13:49:40.000Z",
-    "createdAt": "2026-12-30T15:54:50.092Z",
-    "updatedAt": "2026-12-30T15:54:50.092Z"
-  },
-  {
-    "id": "1c80dccabf1f6de7",
-    "title": "The Real Deal узнал о покупке женихом Соболенко дома в Голливуде",
-    "sport": "Теннис",
-    "category": "Теннис",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/0/54/307986353521540.jpeg",
-    "teaser": "The Real Deal узнал о покупке женихом Соболенко дома в Голливуде",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b34fa5db31f1938bdb7a274",
-    "publishedAt": "2026-12-30T13:44:41.000Z",
-    "createdAt": "2026-12-30T15:54:52.144Z",
-    "updatedAt": "2026-12-30T15:54:52.144Z"
-  },
-  {
-    "id": "d97513d00fda5e64",
-    "title": "Тарпищев предположил, когда Мирра Андреева станет первой ракеткой мира",
-    "sport": "Теннис",
-    "category": "Теннис",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/8/44/527986327499448.jpeg",
-    "teaser": "Тарпищев предположил, когда Мирра Андреева станет первой ракеткой мира",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b34f4eed1c53ed39f3bf5f8",
-    "publishedAt": "2026-12-30T12:38:38.000Z",
-    "createdAt": "2026-12-30T15:54:53.263Z",
-    "updatedAt": "2026-12-30T15:54:53.263Z"
-  },
-  {
-    "id": "5becdc3deae32be5",
-    "title": "Роналдо и Роберто Карлос стали владельцами бразильского клуба",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/6/20/487986274505206.jpeg",
-    "teaser": "Роналдо и Роберто Карлос стали владельцами бразильского клуба",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b34dfe82a8419ecdcf064fa",
-    "publishedAt": "2026-12-30T12:07:00.000Z",
-    "createdAt": "2026-12-30T15:54:54.313Z",
-    "updatedAt": "2026-12-30T15:54:54.313Z"
-  },
-  {
-    "id": "cc18fbe763384685",
-    "title": "В Москве завершилась церемония прощания с Татьяной Тарасовой",
-    "sport": "Другое",
-    "category": "Фигурное катание",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/1/43/527986314815431.jpeg",
-    "teaser": "В Москве завершилась церемония прощания с Татьяной Тарасовой",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b34e7e8c565e19f7560f7fe",
-    "publishedAt": "2026-12-30T11:34:41.000Z",
-    "createdAt": "2026-12-30T15:54:51.118Z",
-    "updatedAt": "2026-12-30T15:54:51.118Z"
-  },
-  {
-    "id": "b83e58e05b837e7d",
-    "title": "«Крылья Советов» расторгли контракт с чемпионом России Ахметовым",
-    "sport": "Футбол",
-    "category": "Футбол",
-    "imageUrl": "https://s0.rbk.ru/v6_top_pics/media/img/7/03/717986286155037.jpeg",
-    "teaser": "«Крылья Советов» расторгли контракт с чемпионом России Ахметовым",
-    "fullContent": "",
-    "sourceName": "РБК Спорт",
-    "sourceUrl": "https://sportrbc.ru/news/6b34e4e9673d3a3224805795",
-    "publishedAt": "2026-12-30T11:30:57.000Z",
-    "createdAt": "2026-12-30T15:54:55.314Z",
-    "updatedAt": "2026-12-30T15:54:55.314Z"
+    "createdAt": "2026-12-30T21:55:47.085Z",
+    "updatedAt": "2026-12-30T21:55:47.085Z"
   },
   {
     "id": "302294b16415c48a",
@@ -136,7 +136,7 @@
     "sourceName": "РБК Спорт",
     "sourceUrl": "https://sportrbc.ru/news/6b22c2a48b39230f95dd7e17",
     "publishedAt": "2026-12-30T08:31:29.000Z",
-    "createdAt": "2026-12-30T15:54:48.935Z",
-    "updatedAt": "2026-12-30T15:54:48.935Z"
+    "createdAt": "2026-12-30T21:55:43.046Z",
+    "updatedAt": "2026-12-30T21:55:43.046Z"
   }
 ]
